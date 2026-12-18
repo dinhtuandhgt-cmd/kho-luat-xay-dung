@@ -1,0 +1,697 @@
+<!DOCTYPE html>
+<html lang="vi"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>10/2021/NĐ-CP Quản lý chi phí (cũ)</title>
+<link rel="stylesheet" href="../kieu.css">
+<script>try{if(localStorage.getItem('toi')==='1')document.documentElement.classList.add('toi')}catch(e){}</script>
+</head><body>
+<header class="dau"><a class="logo" href="../index.html">⚖ Kho luật Xây dựng</a>
+<nav><a href="../index.html">Danh mục</a><a href="../tim-kiem.html">Tìm kiếm</a><a href="../gioi-thieu.html">Giới thiệu</a></nav>
+<form class="tim" action="../tim-kiem.html"><input name="q" type="search" placeholder="Tìm số hiệu, tên, điều..." aria-label="Tìm kiếm"></form>
+<button class="nut-toi" onclick="document.documentElement.classList.toggle('toi');try{localStorage.setItem('toi',document.documentElement.classList.contains('toi')?'1':'0')}catch(e){}" title="Đổi nền sáng/tối">◐</button>
+</header>
+<div class="bo-cuc">
+<aside class="trai"><input class="loc-toc" placeholder="Lọc mục lục / văn bản..." oninput="locToc(this.value)">
+<h3>Mục lục văn bản</h3><ul class="toc">
+<li class="c"><a href="#chuong-i">Chương I QUY ĐỊNH CHUNG</a><ul>
+<li><a href="#d1">Điều 1. Phạm vi điều chỉnh</a></li>
+<li><a href="#d2">Điều 2. Đối tượng áp dụng</a></li>
+<li><a href="#d3">Điều 3. Nguyên tắc quản lý chi phí đầu tư xây dựng</a></li>
+</ul></li>
+<li class="c"><a href="#chuong-ii">Chương II SƠ BỘ TỔNG MỨC ĐẦU TƯ XÂY DỰNG,</a><ul>
+<li><a href="#d4">Điều 4. Xác định, thẩm định, phê duyệt sơ bộ tổng mức đầu tư xây dựng</a></li>
+<li><a href="#d5">Điều 5. Nội dung tổng mức đầu tư xây dựng</a></li>
+<li><a href="#d6">Điều 6. Xác định tổng mức đầu tư xây dựng</a></li>
+<li><a href="#d7">Điều 7. Thẩm tra, thẩm định tổng mức đầu tư xây dựng</a></li>
+<li><a href="#d8">Điều 8. Phê duyệt tổng mức đầu tư xây dựng</a></li>
+<li><a href="#d9">Điều 9. Điều chỉnh tổng mức đầu tư xây dựng</a></li>
+<li><a href="#d10">Điều 10. Thẩm định, phê duyệt chi phí chuẩn bị dự án</a></li>
+</ul></li>
+<li class="c"><a href="#chuong-iii">Chương III DỰ TOÁN XÂY DỰNG</a><ul>
+</ul></li>
+<li class="c"><a href="#muc-1">Mục 1 DỰ TOÁN XÂY DỰNG CÔNG TRÌNH</a><ul>
+<li><a href="#d11">Điều 11. Nội dung dự toán xây dựng công trình</a></li>
+<li><a href="#d12">Điều 12. Xác định dự toán xây dựng công trình</a></li>
+<li><a href="#d13">Điều 13. Thẩm tra, thẩm định dự toán xây dựng công trình</a></li>
+<li><a href="#d14">Điều 14. Phê duyệt dự toán xây dựng công trình</a></li>
+<li><a href="#d15">Điều 15. Điều chỉnh dự toán xây dựng công trình</a></li>
+</ul></li>
+<li class="c"><a href="#muc-2">Mục 2 DỰ TOÁN GÓI THẦU XÂY DỰNG</a><ul>
+<li><a href="#d16">Điều 16. Quy định chung về dự toán gói thầu xây dựng</a></li>
+<li><a href="#d17">Điều 17. Xác định dự toán gói thầu</a></li>
+<li><a href="#d18">Điều 18. Thẩm tra, thẩm định, phê duyệt dự toán gói thầu</a></li>
+<li><a href="#d19">Điều 19. Giá gói thầu xây dựng</a></li>
+</ul></li>
+<li class="c"><a href="#chuong-iv">Chương IV ĐỊNH MỨC XÂY DỰNG, GIÁ XÂY DỰNG CÔNG TRÌNH</a><ul>
+</ul></li>
+<li class="c"><a href="#muc-1-2">Mục 1 ĐỊNH MỨC XÂY DỰNG</a><ul>
+<li><a href="#d20">Điều 20. Hệ thống định mức xây dựng</a></li>
+<li><a href="#d21">Điều 21. Xác định định mức dự toán mới, điều chỉnh định mức dự toán để áp dụng cho công trình</a></li>
+<li><a href="#d22">Điều 22. Rà soát, cập nhật hệ thống định mức xây dựng do cơ quan quản lý nhà nước có thẩm quyền ban hành</a></li>
+<li><a href="#d23">Điều 23. Kinh phí rà soát, cập nhật và xây dựng, điều chỉnh định mức xây dựng</a></li>
+</ul></li>
+<li class="c"><a href="#muc-2-2">Mục 2 GIÁ XÂY DỰNG CÔNG TRÌNH VÀ CHỈ SỐ GIÁ XÂY DỰNG</a><ul>
+<li><a href="#d24">Điều 24. Giá xây dựng công trình</a></li>
+<li><a href="#d25">Điều 25. Suất vốn đầu tư xây dựng</a></li>
+<li><a href="#d26">Điều 26. Quản lý giá xây dựng công trình, suất vốn đầu tư xây dựng</a></li>
+<li><a href="#d27">Điều 27. Chỉ số giá xây dựng</a></li>
+</ul></li>
+<li class="c"><a href="#muc-3">Mục 3 CƠ SỞ DỮ LIỆU VỀ ĐỊNH MỨC XÂY DỰNG, GIÁ XÂY DỰNG</a><ul>
+<li><a href="#d28">Điều 28. Hệ thống cơ sở dữ liệu về định mức xây dựng, giá xây dựng công trình và chỉ số giá xây dựng</a></li>
+<li><a href="#d29">Điều 29. Quản lý hệ thống cơ sở dữ liệu</a></li>
+</ul></li>
+<li class="c"><a href="#chuong-v">Chương V CHI PHÍ QUẢN LÝ DỰ ÁN VÀ TƯ VẤN ĐẦU TƯ XÂY DỰNG</a><ul>
+<li><a href="#d30">Điều 30. Chi phí quản lý dự án</a></li>
+<li><a href="#d31">Điều 31. Chi phí tư vấn đầu tư xây dựng</a></li>
+<li><a href="#d32">Điều 32. Chi phí thuê tư vấn nước ngoài</a></li>
+</ul></li>
+<li class="c"><a href="#chuong-vi">Chương VI THANH TOÁN, QUYẾT TOÁN HỢP ĐỒNG XÂY DỰNG</a><ul>
+<li><a href="#d33">Điều 33. Thanh toán, quyết toán hợp đồng xây dựng</a></li>
+<li><a href="#d34">Điều 34. Thanh toán vốn đầu tư xây dựng</a></li>
+<li><a href="#d35">Điều 35. Quyết toán vốn đầu tư xây dựng</a></li>
+</ul></li>
+<li class="c"><a href="#chuong-vii">Chương VII QUYỀN, NGHĨA VỤ VÀ TRÁCH NHIỆM CỦA NGƯỜI QUYẾT ĐỊNH</a><ul>
+<li><a href="#d36">Điều 36. Quyền và trách nhiệm của người quyết định đầu tư</a></li>
+<li><a href="#d37">Điều 37. Quyền và nghĩa vụ của chủ đầu tư</a></li>
+<li><a href="#d38">Điều 38. Quyền và nghĩa vụ của nhà thầu tư vấn thực hiện công việc về quản lý chi phí đầu tư xây dựng</a></li>
+<li><a href="#d39">Điều 39. Quyền và nghĩa vụ của nhà thầu thi công xây dựng</a></li>
+</ul></li>
+<li class="c"><a href="#chuong-viii">Chương VIII QUẢN LÝ NHÀ NƯỚC VỀ CHI PHÍ ĐẦU TƯ XÂY DỰNG</a><ul>
+<li><a href="#d40">Điều 40. Bộ Xây dựng</a></li>
+<li><a href="#d41">Điều 41. Bộ Kế hoạch và Đầu tư</a></li>
+<li><a href="#d42">Điều 42. Bộ Tài chính</a></li>
+<li><a href="#d43">Điều 43. Các bộ quản lý công trình xây dựng chuyên ngành và Ủy ban nhân dân cấp tỉnh</a></li>
+</ul></li>
+<li class="c"><a href="#chuong-ix">Chương IX ĐIỀU KHOẢN THI HÀNH</a><ul>
+<li><a href="#d44">Điều 44. Quy định chuyển tiếp</a></li>
+<li><a href="#d45">Điều 45. Tổ chức thực hiện</a></li>
+<li><a href="#d46">Điều 46. Hiệu lực thi hành</a></li>
+</ul></li>
+</ul><h3>Danh mục văn bản</h3><ul class="ds-nhom">
+<li><details><summary>Chuẩn bị dự án <small>(4)</small></summary><ul>
+<li><a href="LU027.html"><b>112/2025/QH15</b> Luật Quy hoạch</a></li>
+<li><a href="ND046.html"><b>85/2025/NĐ-CP</b> Quy định chi tiết thi hành một số điều của Luật Đầu tư công</a></li>
+<li><a href="ND047.html"><b>275/2025/NĐ-CP</b> Sửa đổi, bổ sung một số điều của Nghị định số 85/2025/NĐ-CP quy định chi tiết thi hành một</a></li>
+<li><a href="ND048.html"><b>19/2026/NĐ-CP</b> Quy định về trình tự, thủ tục thẩm định dự án quan trọng quốc gia và giám sát, đánh giá đầ</a></li>
+</ul></details></li>
+<li><details><summary>Luật nền <small>(23)</small></summary><ul>
+<li><a href="LU001.html"><b>135/2025/QH15</b> Luật Xây dựng</a></li>
+<li><a href="LU002.html"><b>91/2015/QH13</b> Bộ luật Dân sự</a></li>
+<li><a href="LU003.html"><b>VBHN 113/VBHN-VPQH</b> Luật Thương mại (bản hợp nhất)</a></li>
+<li><a href="LU004.html"><b>74/VBHN-VPQH (Luật Đấu thầu 22/2023/QH15)</b> Luật Đấu thầu (bản hợp nhất)</a></li>
+<li><a href="LU005.html"><b>VBHN 03/VBHN-VPQH</b> Luật Đầu tư công (bản hợp nhất)</a></li>
+<li><a href="LU006.html"><b>VBHN 81/VBHN-VPQH</b> Luật Đầu tư theo phương thức PPP (bản hợp nhất)</a></li>
+<li><a href="LU007.html"><b>143/2025/QH15</b> Luật Đầu tư</a></li>
+<li><a href="LU008.html"><b>VBHN 79/VBHN-VPQH</b> Luật Nhà ở (bản hợp nhất)</a></li>
+<li><a href="LU009.html"><b>VBHN 06/VBHN-VPQH</b> Luật Kinh doanh bất động sản (bản hợp nhất)</a></li>
+<li><a href="LU010.html"><b>VBHN 44/VBHN-VPQH</b> Luật Đất đai (bản hợp nhất)</a></li>
+<li><a href="LU011.html"><b>Luật gốc 54/2010/QH12; VBHN 60/VBHN-VPQH</b> Luật Trọng tài thương mại</a></li>
+<li><a href="LU012.html"><b>48/2024/QH15; VBHN số 12/VBHN-VPQH (theo tên file)</b> Luật Thuế giá trị gia tăng</a></li>
+<li><a href="LU013.html"><b>55/2024/QH15</b> Luật Phòng cháy, chữa cháy và cứu nạn, cứu hộ</a></li>
+<li><a href="LU014.html"><b>VBHN 14/VBHN-VPQH</b> Luật An toàn, vệ sinh lao động (bản hợp nhất)</a></li>
+<li><a href="LU015.html"><b>VBHN 98/VBHN-VPQH</b> Luật Bảo vệ môi trường (bản hợp nhất)</a></li>
+<li><a href="LU016.html"><b>VBHN 154/VBHN-VPQH</b> Luật Xây dựng 2014 và luật sửa đổi (bản hợp nhất trước 01/07/2026)</a></li>
+<li><a href="LU017.html"><b>24/2026/QH16</b> Luật sửa đổi, bổ sung một số điều của Luật Đầu tư (có sửa Điều 88 Luật Xây dựng 135/2025/Q</a></li>
+<li><a href="LU018.html"><b>40/2019/QH14</b> Luật Kiến trúc</a></li>
+<li><a href="LU019.html"><b>19/2026/QH16</b> Luật Sửa đổi, bổ sung một số điều của Luật Kiến trúc</a></li>
+<li><a href="LU020.html"><b>47/2024/QH15</b> Luật Quy hoạch đô thị và nông thôn</a></li>
+<li><a href="LU021.html"><b>157/2026/VBHN-LQ-VPQH</b> Hợp nhất Luật Quy hoạch đô thị và nông thôn</a></li>
+<li><a href="LU022.html"><b>144/2025/QH15</b> Luật sửa đổi, bổ sung một số điều của Luật Quy hoạch đô thị và nông thôn</a></li>
+<li><a href="LU023.html"><b>118/2025/QH15</b> Luật sửa đổi, bổ sung một số điều của 10 luật có liên quan đến an ninh, trật tự</a></li>
+</ul></details></li>
+<li><details open><summary>Nghị định <small>(43)</small></summary><ul>
+<li><a href="ND001.html"><b>210/2026/NĐ-CP</b> Hợp đồng xây dựng</a></li>
+<li><a href="ND002.html"><b>217/2026/NĐ-CP</b> Quản lý hoạt động xây dựng (dự án, thẩm định, giấy phép xây dựng)</a></li>
+<li><a href="ND003.html"><b>206/2026/NĐ-CP</b> Quản lý chi phí đầu tư xây dựng</a></li>
+<li><a href="ND004.html"><b>207/2026/NĐ-CP</b> Quản lý chất lượng, thi công xây dựng và bảo trì công trình</a></li>
+<li><a href="ND005.html"><b>NĐ gốc 67/2023/NĐ-CP ngày 06/09/2023; sửa đổi bởi 220/2026/NĐ-CP</b> Bảo hiểm bắt buộc (gồm bảo hiểm trong đầu tư xây dựng)</a></li>
+<li><a href="ND006.html"><b>212/2026/NĐ-CP</b> Điều kiện năng lực hoạt động xây dựng, cơ sở dữ liệu quốc gia</a></li>
+<li><a href="ND007.html"><b>NĐ gốc 214/2025/NĐ-CP (P); sửa đổi bởi 349/2026/NĐ-CP</b> Lựa chọn nhà thầu (hướng dẫn Luật Đấu thầu)</a></li>
+<li><a href="ND008.html"><b>254/2025/NĐ-CP</b> Quản lý, thanh toán, quyết toán dự án sử dụng vốn đầu tư công</a></li>
+<li><a href="ND009.html"><b>193/2026/NĐ-CP</b> Quyết toán vốn đầu tư dự án</a></li>
+<li><a href="ND010.html"><b>339/2026/NĐ-CP</b> Xử phạt vi phạm hành chính trong xây dựng, hạ tầng kỹ thuật, nhà ở, kinh doanh BĐS</a></li>
+<li><a href="ND011.html"><b>209/2026/NĐ-CP</b> Vật liệu xây dựng</a></li>
+<li><a href="ND012.html"><b>37/2015/NĐ-CP; sửa đổi bởi 50/2021/NĐ-CP ngày 01/04/2021</b> Hợp đồng xây dựng (cũ)</a></li>
+<li class="hien"><a href="ND013.html"><b>10/2021/NĐ-CP</b> Quản lý chi phí (cũ)</a></li>
+<li><a href="ND014.html"><b>06/2021/NĐ-CP</b> Quản lý chất lượng (cũ)</a></li>
+<li><a href="ND015.html"><b>175/2024/NĐ-CP</b> Quản lý hoạt động xây dựng (cũ)</a></li>
+<li><a href="ND016.html"><b>18/2019/NĐ-CP</b> Quản lý và thực hiện hoạt động khắc phục hậu quả bom mìn vật nổ sau chiến tranh</a></li>
+<li><a href="ND017.html"><b>48/VBHN-BXD</b> hợp nhất Nghị định về quản lý không gian xây dựng ngầm đô thị</a></li>
+<li><a href="ND018.html"><b>47/VBHN-BXD</b> hợp nhất Nghị định về quản lý và sử dụng chung công trình hạ tầng kỹ thuật</a></li>
+<li><a href="ND019.html"><b>55/VBHN-BXD</b> hợp nhất Nghị định về quản lý đầu tư phát triển đô thị</a></li>
+<li><a href="ND020.html"><b>54/VBHN-BXD</b> hợp nhất Nghị định Quy định về thí nghiệm chuyên ngành xây dựng</a></li>
+<li><a href="ND021.html"><b>25/VBHN-BXD</b> hợp nhất Nghị định Quy định chi tiết một số điều của Luật Kiến trúc</a></li>
+<li><a href="ND022.html"><b>24/VBHN-BXD</b> hợp nhất Nghị định Quy định chi tiết một số điều của Luật Nhà ở về phát triển và quản lý n</a></li>
+<li><a href="ND023.html"><b>21/VBHN-BXD</b> hợp nhất Nghị định Quy định chi tiết một số điều của Luật Nhà ở</a></li>
+<li><a href="ND024.html"><b>20/VBHN-BXD</b> hợp nhất Nghị định Quy định chi tiết một số điều của Luật Nhà ở về cải tạo, xây dựng lại n</a></li>
+<li><a href="ND025.html"><b>18/VBHN-BXD</b> hợp nhất Nghị định Quy định chi tiết một số điều của Luật Quy hoạch đô thị và nông thôn</a></li>
+<li><a href="ND026.html"><b>06/VBHN-BXD</b> hợp nhất Nghị định về xây dựng, quản lý, sử dụng nghĩa trang và cơ sở hỏa táng</a></li>
+<li><a href="ND027.html"><b>04/VBHN-BXD</b> hợp nhất Nghị định về quản lý đầu tư phát triển đô thị</a></li>
+<li><a href="ND028.html"><b>03/VBHN-BXD</b> hợp nhất Nghị định Quy định chi tiết một số nội dung về quản lý chất lượng, thi công xây d</a></li>
+<li><a href="ND029.html"><b>124/2026/VBHN-NĐ-BXD (đính chính từ 124/2026/VBHN-TT-BXD)</b> Hợp nhất Nghị định quy định chi tiết một số điều của Luật Kinh doanh bất động sản</a></li>
+<li><a href="ND030.html"><b>85/2026/VBHN-NĐ-BXD</b> Hợp nhất Nghị định Quy định chi tiết và biện pháp thi hành về thiết kế kỹ thuật tổng thể c</a></li>
+<li><a href="ND031.html"><b>178/2025/NĐ-CP</b> Quy định chi tiết một số điều của Luật Quy hoạch đô thị và nông thôn</a></li>
+<li><a href="ND032.html"><b>34/2026/NĐ-CP</b> Sửa đổi, bổ sung một số điều của Nghị định số 178/2025/NĐ-CP ngày 01 tháng 7 năm 2025 của </a></li>
+<li><a href="ND033.html"><b>85/2020/NĐ-CP</b> quy định chi tiết một số điều của Luật Kiến trúc.</a></li>
+<li><a href="ND034.html"><b>14/2026/NĐ-CP</b> Sửa đổi, bổ sung một số điều của các Nghị định để cắt giảm, đơn giản hóa thủ tục hành chín</a></li>
+<li><a href="ND035.html"><b>95/2024/NĐ-CP</b> Quy định chi tiết một số điều của Luật Nhà ở</a></li>
+<li><a href="ND036.html"><b>105/2025/NĐ-CP</b> quy định chi tiết một số điều và biện pháp thi hành Luật Phòng cháy, chữa cháy và cứu nạn,</a></li>
+<li><a href="ND037.html"><b>08/2022/NĐ-CP</b> Quy định chi tiết một số điều của Luật Bảo vệ môi trường</a></li>
+<li><a href="ND038.html"><b>347/2026/NĐ-CP</b> Sửa đổi, bổ sung một số điều của Nghị định số 169/2025/NĐ-CP ngày 30 tháng 6 năm 2025 của </a></li>
+<li><a href="ND039.html"><b>05/2025/NĐ-CP</b> Sửa đổi, bổ sung một số điều của Nghị định số 08/2022/NĐ-CP ngày 10 tháng 01 năm 2022 của </a></li>
+<li><a href="ND040.html"><b>48/2026/NĐ-CP</b> Sửa đổi, bổ sung một số điều của Nghị định số 08/2022/NĐ-CP ngày 10 tháng 01 năm 2022 của </a></li>
+<li><a href="ND041.html"><b>54/2026/NĐ-CP</b> Sửa đổi, bổ sung một số điều của các Nghị định trong lĩnh vực nhà ở, kinh doanh bất động s</a></li>
+<li><a href="ND042.html"><b>64/2026/VBHN-NĐ-BTC</b> Hợp nhất Nghị định về bảo hiểm bắt buộc, gồm bảo hiểm trong hoạt động xây dựng</a></li>
+<li><a href="ND043.html"><b>36/2026/VBHN-NĐ-BTC</b> Quy định chi tiết một số điều và biện pháp thi hành Luật Đấu thầu về lựa chọn nhà thầu</a></li>
+</ul></details></li>
+<li><details><summary>PCCC <small>(1)</small></summary><ul>
+<li><a href="TT063.html"><b>36/2025/TT-BCA</b> Quy định chi tiết một số điều của Luật Phòng cháy, chữa cháy và cứu nạn, cứu hộ và Nghị đị</a></li>
+</ul></details></li>
+<li><details><summary>Quy hoạch, chuẩn bị kỹ thuật (san nền) <small>(1)</small></summary><ul>
+<li><a href="TT064.html"><b>01/2021/TT-BXD</b> Thông tư ban hành QCVN 01:2021/BXD Quy chuẩn kỹ thuật quốc gia về Quy hoạch xây dựng</a></li>
+</ul></details></li>
+<li><details><summary>Quyết toán <small>(1)</small></summary><ul>
+<li><a href="TT062.html"><b>73/2026/TT-BTC</b> Quy định về hệ thống mẫu biểu sử dụng trong công tác quyết toán vốn đầu tư dự án</a></li>
+</ul></details></li>
+<li><details><summary>Sắp xếp đơn vị hành chính <small>(2)</small></summary><ul>
+<li><a href="HC001.html"><b>202/2025/QH15</b> NQ của Quốc hội về sắp xếp ĐVHC cấp tỉnh</a></li>
+<li><a href="HC002.html"><b>1656/NQ-UBTVQH15</b> NQ của UBTVQH về sắp xếp ĐVHC cấp xã của TP Hà Nội năm 2025</a></li>
+</ul></details></li>
+<li><details><summary>Tham khảo <small>(5)</small></summary><ul>
+<li><a href="TK001.html"><b>chưa kiểm chứng</b> Án lệ về lãi chậm trả tiền</a></li>
+<li><a href="TK002.html"><b>08/2016/AL</b> Án lệ 08/2016/AL</a></li>
+<li><a href="TK003.html"><b>Bản án 15/2023/KDTM-PT</b> Tài liệu án lệ về tranh chấp HĐ thi công xây dựng</a></li>
+<li><a href="TK004.html"><b>2111/BXD-KTQLXD; 158/BXD-KTQLXD (P)</b> Công văn Bộ Xây dựng hướng dẫn HĐXD năm 2026</a></li>
+<li><a href="TK005.html"><b>16920/BXD-QLN</b> đính chính văn bản hợp nhất số 124/2026/VBHN-TT-BXD ngày 30/9/2026 của Bộ Xây dựng</a></li>
+</ul></details></li>
+<li><details><summary>Thuế <small>(1)</small></summary><ul>
+<li><a href="LU026.html"><b>09/2026/QH16</b> Luật sửa đổi, bổ sung một số điều của Luật Thuế thu nhập cá nhân, Luật Thuế giá trị gia tă</a></li>
+</ul></details></li>
+<li><details><summary>Thông tư, hướng dẫn BXD <small>(55)</small></summary><ul>
+<li><a href="TT001.html"><b>36/2026/TT-BXD</b> Hướng dẫn phương pháp xác định và quản lý chi phí đầu tư xây dựng</a></li>
+<li><a href="TT002.html"><b>37/2026/TT-BXD</b> Phương pháp xác định định mức dự toán, chỉ tiêu kinh tế kỹ thuật, giá nhân công</a></li>
+<li><a href="TT003.html"><b>32/2026/TT-BXD</b> Quy định chi tiết NĐ 207/2026 về chất lượng, thi công, bảo trì</a></li>
+<li><a href="TT004.html"><b>38/2026/TT-BXD</b> Ban hành định mức xây dựng</a></li>
+<li><a href="TT005.html"><b>40/2026/TT-BXD</b> Hướng dẫn xác định chi phí bảo trì công trình</a></li>
+<li><a href="TT006.html"><b>1040/QĐ-BXD</b> Quyết định công bố mẫu hợp đồng xây dựng</a></li>
+<li><a href="TT007.html"><b>02/2023/TT-BXD</b> Hướng dẫn HĐXD (cũ)</a></li>
+<li><a href="TT008.html"><b>195/2019/TT-BQP</b> Hướng dẫn Nghị định 18/2019/NĐ-CP về quản lý và thực hiện hoạt động khắc phục hậu quả bom </a></li>
+<li><a href="TT009.html"><b>49/VBHN-BXD</b> hợp nhất Thông tư hướng dẫn về quản lý cơ sở dữ liệu công trình ngầm đô thị</a></li>
+<li><a href="TT010.html"><b>46/2026/TT-BXD</b> Ban hành Quy chuẩn kỹ thuật quốc gia về quy hoạch đô thị và nông thôn</a></li>
+<li><a href="TT011.html"><b>42/2026/TT-BXD</b> Sửa đổi, bổ sung một số điều của các Thông tư ban hành quy trình kiểm định kỹ thuật an toà</a></li>
+<li><a href="TT012.html"><b>41/2026/TT-BXD</b> Quản lý chất lượng sản phẩm, hàng hóa vật liệu xây dựng</a></li>
+<li><a href="TT013.html"><b>34/2026/TT-BXD</b> Quy định chi tiết về cấp công trình xây dựng phục vụ quản lý hoạt động xây dựng</a></li>
+<li><a href="TT014.html"><b>33/2026/TT-BXD</b> Quy định chi tiết một số nội dung về đánh giá an toàn công trình trong quá trình khai thác</a></li>
+<li><a href="TT015.html"><b>29/2026/TT-BXD</b> Hướng dẫn thi hành một số điều của Nghị định số 61/2026/NĐ-CP ngày 13 tháng 02 năm 2026 củ</a></li>
+<li><a href="TT016.html"><b>15/2026/TT-BXD</b> Quy định về giám định tư pháp trong lĩnh vực chuyên môn thuộc thẩm quyền quản lý của Bộ Xâ</a></li>
+<li><a href="TT017.html"><b>16/2026/TT-BXD</b> Hướng dẫn xác định và quản lý các chi phí liên quan đến việc xây dựng, điều chỉnh chương t</a></li>
+<li><a href="TT018.html"><b>10/2026/TT-BXD</b> Hướng dẫn thực hiện một số nội dung tiêu chí thuộc Bộ tiêu chí quốc gia về xã nông thôn mớ</a></li>
+<li><a href="TT019.html"><b>11/2026/TT-BXD</b> Quy định danh mục, quy cách và chỉ tiêu kỹ thuật khoáng sản làm vật liệu xây dựng được phé</a></li>
+<li><a href="TT020.html"><b>17/VBHN-BXD</b> hợp nhất Thông tư Quy định chi tiết một số điều của Luật Nhà ở</a></li>
+<li><a href="TT021.html"><b>05/VBHN-BXD</b> hợp nhất Thông tư Quy định đánh số và gắn biển số nhà, công trình xây dựng</a></li>
+<li><a href="TT022.html"><b>03/2026/TT-BXD</b> Hướng dẫn một số điều của Nghị định về phát triển đô thị thông minh</a></li>
+<li><a href="TT024.html"><b>69/2025/TT-BXD</b> Quy định dán nhãn năng lượng đối với các phương tiện sử dụng năng lượng thuộc phạm vi quản</a></li>
+<li><a href="TT025.html"><b>68/2025/TT-BXD</b> Ban hành định mức kinh tế - kỹ thuật công tác thu tiền sử dụng đường bộ đối với các dự án </a></li>
+<li><a href="TT026.html"><b>65/2025/TT-BXD</b> Bãi bỏ một số văn bản quy phạm pháp luật thuộc thẩm quyền của Bộ trưởng Bộ Xây dựng</a></li>
+<li><a href="TT027.html"><b>63/2025/TT-BXD</b> Hướng dẫn Điều 23 của Nghị định số 105/2025/NĐ-CP ngày 15/5/2025 của Chính phủ quy định ch</a></li>
+<li><a href="TT028.html"><b>60/2025/TT-BXD</b> Sửa đổi, bổ sung một số nội dung các Thông tư số 11/2021/TT-BXD ngày 31 tháng 8 năm 2021 c</a></li>
+<li><a href="TT029.html"><b>138/2026/VBHN-TT-BXD</b> Hợp nhất Thông tư Ban hành quy chuẩn kỹ thuật quốc gia về sản phẩm, hàng hóa vật liệu xây </a></li>
+<li><a href="TT030.html"><b>75/2026/TT-BXD</b> Sửa đổi, bổ sung một số điều của Thông tư số 13/2018/TT-BXD ngày 27 tháng 12 năm 2018 của </a></li>
+<li><a href="TT031.html"><b>74/2026/TT-BXD</b> Ban hành Quy chuẩn kỹ thuật quốc gia về Hệ thống công trình hạ tầng kỹ thuật - Bãi đỗ xe</a></li>
+<li><a href="TT032.html"><b>73/2026/TT-BXD</b> Quy định về phân cấp và quy trình kiểm tra chuyên ngành trong lĩnh vực quản lý nhà nước củ</a></li>
+<li><a href="TT033.html"><b>94/2026/VBHN-QĐ-BXD</b> Hợp nhất Quyết định Ban hành một số cơ chế, chính sách phát triển nhà ở cho sinh viên các </a></li>
+<li><a href="TT034.html"><b>86/2026/VBHN-TT-BXD</b> Hơp nhất Thông tư Hướng dẫn việc xác định các đối tượng được vay vốn hỗ trợ nhà ở theo Ngh</a></li>
+<li><a href="TT035.html"><b>83/2026/VBHN-TT-BXD</b> Hợp nhất Thông tư Quy định về hồ sơ thiết kế kiến trúc và mẫu chứng chỉ hành nghề kiến trú</a></li>
+<li><a href="TT036.html"><b>70/2026/TT-BXD</b> Hướng dẫn một số nội dung xác định và quản lý chi phí dự án đầu tư xây dựng tuyến đường sắ</a></li>
+<li><a href="TT037.html"><b>82/2026/VBHN-TT-BXD</b> Hợp nhất Thông tư Hướng dẫn quản lý cây xanh đô thị</a></li>
+<li><a href="TT038.html"><b>81/2026/VBHN-TT-BXD</b> Hợp nhất Thông tư Ban hành QCVN 07:2023/BXD Quy chuẩn kỹ thuật quốc gia về Hệ thống công t</a></li>
+<li><a href="TT039.html"><b>69/2026/TT-BXD</b> Quy định về Hệ thống thông tin, Cơ sở dữ liệu cấp nước sạch và thoát nước đô thị</a></li>
+<li><a href="TT040.html"><b>97/2026/VBHN-TT-BXD</b> Hợp nhất Thông tư Quy định về chỉ tiêu xây dựng đô thị tăng trưởng xanh</a></li>
+<li><a href="TT041.html"><b>92/2026/VBHN-TT-BXD</b> Hợp nhất Thông tư Ban hành QCVN 06:2022/BXD Quy chuẩn kỹ thuật quốc gia về An toàn cháy ch</a></li>
+<li><a href="TT042.html"><b>90/2026/VBHN-TT-BXD</b> Hợp nhất Thông tư Hướng dẫn một số nội dung về lập và quản lý chi phí đầu tư xây dựng công</a></li>
+<li><a href="TT043.html"><b>89/2026/VBHN-TT-BXD</b> Hợp nhất Thông tư Hướng dẫn một số nội dung, phương pháp xác định và quản lý chi phí đầu t</a></li>
+<li><a href="TT044.html"><b>87/2026/VBHN-TT-BXD</b> Hợp nhất Thông tư Hướng dẫn phương pháp xác định chi phí lập và tổ chức thực hiện quy chế </a></li>
+<li><a href="TT045.html"><b>63/2026/TT-BXD</b> Ban hành định mức dự toán xây dựng Dự án thành phần 2 thuộc Dự án đầu tư xây dựng tuyến đư</a></li>
+<li><a href="TT046.html"><b>61/2026/TT-BXD</b> Ban hành Quy chuẩn kỹ thuật quốc gia về Công trình dân dụng - Phần 3: Công trình xây dựng </a></li>
+<li><a href="TT047.html"><b>62/2026/TT-BXD</b> Ban hành Quy chuẩn kỹ thuật quốc gia về Đường sắt đô thị - Loại hình metro</a></li>
+<li><a href="TT048.html"><b>62/2026/VBHN-TT-BXD</b> Hợp nhất Thông tư Ban hành quy trình kiểm định kỹ thuật an toàn đối với hệ thống cốp pha t</a></li>
+<li><a href="TT049.html"><b>61/2026/VBHN-TT-BXD</b> Hợp nhất Thông tư Ban hành quy trình kiểm định kỹ thuật an toàn đối với cần trục tháp, máy</a></li>
+<li><a href="TT050.html"><b>60/2026/VBHN-TT-BXD</b> Hợp nhất Thông tư Ban hành quy trình kiểm định kỹ thuật an toàn đối với máy khoan, máy ép </a></li>
+<li><a href="TT051.html"><b>59/VBHN-BXD</b> hợp nhất Thông tư Quy định chi tiết một số điều của Luật Quy hoạch đô thị và nông thôn</a></li>
+<li><a href="TT052.html"><b>80/2026/TT-BXD</b> Quy định chế độ báo cáo định kỳ thuộc phạm vi quản lý nhà nước của Bộ Xây dựng</a></li>
+<li><a href="TT053.html"><b>39/2026/TT-BXD</b> Thông tư số 39/2026/TT-BXD Hệ thống thông tin Cơ sở dữ liệu quốc gia về hoạt động xây dựng</a></li>
+<li><a href="TT054.html"><b>16/2021/TT-BXD</b> ban hành QCVN 18:2021/BXD Quy chuẩn kỹ thuật quốc gia về An toàn trong thi công xây dựng.</a></li>
+<li><a href="TT055.html"><b>101/2025/TT-BQP</b> Sửa đổi, bổ sung một số điều các Thông tư về điều tra, khảo sát, rà phá bom mìn vật nổ</a></li>
+<li><a href="TT056.html"><b>1538/QĐ-BXD</b> Đính chính Thông tư số 36/2026/TT-BXD ngày 26 tháng 6 năm 2026 của Bộ trưởng Bộ Xây dựng h</a></li>
+</ul></details></li>
+<li><details><summary>Vận hành, khai thác bến phà <small>(1)</small></summary><ul>
+<li><a href="TT023.html"><b>26/VBHN-BXD</b> Hợp nhất Thông tư hướng dẫn xây dựng quy trình vận hành, khai thác bến phà, bến khách ngan</a></li>
+</ul></details></li>
+<li><details><summary>Đất đai <small>(6)</small></summary><ul>
+<li><a href="NQ002.html"><b>254/2025/QH15</b> Quy định một số cơ chế, chính sách tháo gỡ khó khăn, vướng mắc trong tổ chức thi hành Luật</a></li>
+<li><a href="ND049.html"><b>88/2024/NĐ-CP</b> Quy định về bồi thường, hỗ trợ, tái định cư khi Nhà nước thu hồi đất</a></li>
+<li><a href="ND050.html"><b>49/2026/NĐ-CP</b> Quy định chi tiết và hướng dẫn một số điều của Nghị quyết số 254/2025/QH15 về cơ chế, chín</a></li>
+<li><a href="ND051.html"><b>102/2024/NĐ-CP</b> Quy định chi tiết thi hành một số điều của Luật Đất đai</a></li>
+<li><a href="ND052.html"><b>103/2024/NĐ-CP</b> Quy định về tiền sử dụng đất, tiền thuê đất</a></li>
+<li><a href="ND053.html"><b>71/2024/NĐ-CP</b> Quy định về giá đất</a></li>
+</ul></details></li>
+<li><details><summary>Đấu thầu <small>(2)</small></summary><ul>
+<li><a href="TT060.html"><b>79/2025/TT-BTC</b> Hướng dẫn việc cung cấp, đăng tải thông tin về đấu thầu và mẫu hồ sơ đấu thầu trên Hệ thốn</a></li>
+<li><a href="TT061.html"><b>134/2026/TT-BTC</b> Quy định chi tiết mẫu hồ sơ yêu cầu áp dụng hình thức chỉ định thầu, báo cáo đánh giá, báo</a></li>
+</ul></details></li>
+<li><details><summary>Đầu tư, điều kiện kinh doanh <small>(1)</small></summary><ul>
+<li><a href="NQ001.html"><b>66.17/2026/NQ-CP</b> Cắt giảm, sửa đổi ngành, nghề đầu tư kinh doanh có điều kiện</a></li>
+</ul></details></li>
+<li><details><summary>Địa chất và khoáng sản <small>(8)</small></summary><ul>
+<li><a href="LU024.html"><b>54/2024/QH15</b> Luật Địa chất và khoáng sản</a></li>
+<li><a href="ND044.html"><b>193/2025/NĐ-CP</b> Quy định chi tiết một số điều và biện pháp thi hành Luật Địa chất và khoáng sản</a></li>
+<li><a href="ND045.html"><b>21/2026/NĐ-CP</b> Sửa đổi Nghị định 193/2025/NĐ-CP và quy định chi tiết Luật sửa đổi Luật Địa chất và khoáng</a></li>
+<li><a href="TT057.html"><b>36/2025/TT-BNNMT</b> Quy định về khai thác khoáng sản, khai thác tận thu khoáng sản và thu hồi khoáng sản</a></li>
+<li><a href="TT058.html"><b>04/2026/TT-BNNMT</b> Sửa đổi, bổ sung một số điều của một số thông tư thuộc lĩnh vực địa chất và khoáng sản</a></li>
+<li><a href="LU025.html"><b>147/2025/QH15</b> Luật sửa đổi, bổ sung một số điều của Luật Địa chất và khoáng sản</a></li>
+<li><a href="TT059.html"><b>54/2026/TT-BCT</b> Quy định về khai thác khoáng sản, khai thác tận thu khoáng sản và thu hồi khoáng sản</a></li>
+<li><a href="QD001.html"><b>3914/QĐ-BNNMT</b> Bãi bỏ một số Thông tư của Bộ trưởng Bộ Nông nghiệp và Môi trường trong lĩnh vực địa chất </a></li>
+</ul></details></li>
+</ul></aside>
+<main class="noi-dung">
+<p class="duong-dan"><a href="index.html">Danh mục</a> › Nghị định › 10/2021/NĐ-CP</p>
+<h1>Nghị định Quản lý chi phí (cũ)</h1>
+<p class="phu">10/2021/NĐ-CP · Chính phủ <span class="tt tt-het">Hết hiệu lực toàn bộ</span></p>
+<div class="canh-bao">Văn bản đã <b>hết hiệu lực toàn bộ</b> theo rà soát của kho. Chỉ dùng để tra theo thời điểm hoặc trường hợp chuyển tiếp.</div>
+<details class="the-thong-tin" open><summary>Thông tin hiệu lực và nguồn (theo chỉ mục kho)</summary><table><tr><th>Số/ký hiệu</th><td>10/2021/NĐ-CP</td></tr><tr><th>Loại</th><td>Nghị định</td></tr><tr><th>Cơ quan ban hành</th><td>Chính phủ</td></tr><tr><th>Ngày ban hành</th><td>09/02/2021</td></tr><tr><th>Ngày có hiệu lực</th><td>01/01/2021</td></tr><tr><th>Trạng thái hiệu lực</th><td><span class="tt tt-het">Hết hiệu lực toàn bộ</span></td></tr><tr><th>Đối tượng đánh giá hiệu lực</th><td>Chính văn bản mang số hiệu này</td></tr><tr><th>Văn bản thay thế/bị thay thế</th><td>Bị thay thế bởi <a class="lk" href="ND003.html" title="Mở văn bản ND003">206/2026/NĐ-CP</a> từ 01/07/2026.</td></tr><tr><th>Quy định chuyển tiếp</th><td>chưa kiểm chứng</td></tr><tr><th>Tình trạng bản lưu</th><td>Bản lịch sử; chỉ tra cứu chuyển tiếp</td></tr><tr><th>Căn cứ kiểm chứng</th><td>khoản 3 Điều 38 NĐ <a class="lk" href="ND003.html" title="Mở văn bản ND003">206/2026/NĐ-CP</a>.</td></tr><tr><th>Ngày kiểm tra hiệu lực</th><td>18/11/2026</td></tr><tr><th>Ghi chú</th><td>Giữ file gốc để áp dụng theo thời điểm và điều khoản chuyển tiếp, không dùng như quy định hiện hành chung.</td></tr><tr><th>Nguồn</th><td><a href="https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-10-2021-nd-cp-33243.htm" target="_blank" rel="noopener">https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-10-2021-nd-cp-33243.htm</a></td></tr></table></details>
+<section class="lien-quan"><h2>Văn bản liên quan trong kho</h2><ul><li><a href="ND003.html"><b>206/2026/NĐ-CP</b> Quản lý chi phí đầu tư xây dựng</a> <span class="tt tt-con">Còn hiệu lực</span></li></ul></section>
+<article class="van-ban"><p>CHÍNH PHỦ</p>
+<p>CHÍNH PHỦ</p>
+<p>Số: 10/2021/NĐ-CP</p>
+<p>CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM</p>
+<p>Độc lập - Tự do - Hạnh phúc</p>
+<p>Hà Nội, ngày 09 tháng 02 năm 2021</p>
+<p>NGHỊ ĐỊNH</p>
+<p>Về quản lý chi phí đầu tư xây dựng</p>
+<p>Căn cứ Luật Tổ chức Chính phủ ngày 19 tháng 6 năm 2015; Luật sửa đổi, bổ sung một số điều của Luật Tổ chức Chính phủ và Luật Tổ chức chính quyền địa phương ngày 22 tháng 11 năm 2019;</p>
+<p>Căn cứ Luật Xây dựng ngày 18 tháng 6 năm 2014; Luật sửa đổi, bổ sung một số điều của Luật Xây dựng ngày 17 tháng 6 năm 2020;</p>
+<p>Căn cứ Luật Đầu tư ngày 17 tháng 6 năm 2020;</p>
+<p>Căn cứ Luật Đầu tư công ngày 13 tháng 6 năm 2019;</p>
+<p>Căn cứ Luật Đầu tư theo phương thức đối tác công tư ngày 18 tháng 6 năm 2020;</p>
+<p>Căn cứ Luật Đấu thầu ngày 26 tháng 11 năm 2013;</p>
+<p>Theo đề nghị của Bộ trưởng Bộ Xây dựng;</p>
+<p>Chính phủ ban hành Nghị định về quản lý chi phí đầu tư xây dựng.</p>
+<h2 id="chuong-i"><a class="neo" href="#chuong-i">#</a>Chương I<br><span>QUY ĐỊNH CHUNG</span></h2>
+<h3 id="d1"><a class="neo" href="#d1">#</a>Điều 1. Phạm vi điều chỉnh</h3>
+<p class="khoan">1. Nghị định này quy định về quản lý chi phí đầu tư xây dựng các dự án sử dụng vốn đầu tư công, vốn nhà nước ngoài đầu tư công, dự án đầu tư theo phương thức đối tác công tư (sau đây gọi tắt là dự án PPP), gồm: sơ bộ tổng mức đầu tư xây dựng, tổng mức đầu tư xây dựng, dự toán xây dựng, giá gói thầu xây dựng; định mức xây dựng, giá xây dựng công trình, chi phí quản lý dự án và tư vấn đầu tư xây dựng; thanh toán và quyết toán hợp đồng xây dựng, thanh toán và quyết toán vốn đầu tư xây dựng; quyền và trách nhiệm của người quyết định đầu tư, quyền và nghĩa vụ của chủ đầu tư, nhà thầu thi công xây dựng, nhà thầu tư vấn trong quản lý chi phí đầu tư xây dựng.</p>
+<p class="khoan">2. Việc quản lý chi phí đầu tư xây dựng các dự án sử dụng nguồn vốn hỗ trợ phát triển chính thức (gọi tắt là ODA), vốn vay ưu đãi của nhà tài trợ nước ngoài thực hiện theo quy định của điều ước quốc tế; thỏa thuận về vốn ODA, vốn vay ưu đãi đã được ký kết; quy định tại Nghị định này và pháp luật về quản lý sử dụng vốn ODA, vốn vay ưu đãi của các nhà tài trợ nước ngoài.</p>
+<h3 id="d2"><a class="neo" href="#d2">#</a>Điều 2. Đối tượng áp dụng</h3>
+<p class="khoan">1. Nghị định này áp dụng đối với cơ quan, tổ chức, cá nhân có liên quan đến quản lý chi phí đầu tư xây dựng các dự án sử dụng vốn đầu tư công, vốn nhà nước ngoài đầu tư công, dự án PPP.</p>
+<p class="khoan">2. Các tổ chức, cá nhân tham khảo các quy định tại Nghị định này để quản lý chi phí đầu tư xây dựng đối với các dự án ngoài quy định tại khoản 1 Điều này.</p>
+<h3 id="d3"><a class="neo" href="#d3">#</a>Điều 3. Nguyên tắc quản lý chi phí đầu tư xây dựng</h3>
+<p class="khoan">1. Quản lý chi phí đầu tư xây dựng phải đảm bảo các nguyên tắc quy định tại Điều 132 Luật Xây dựng và khoản 50 Điều 1 Luật sửa đổi, bổ sung một số điều của Luật Xây dựng, phù hợp với từng nguồn vốn để đầu tư xây dựng, hình thức đầu tư, phương thức thực hiện, kế hoạch thực hiện của dự án và quy định của pháp luật liên quan.</p>
+<p class="khoan">2. Quy định rõ và thực hiện đúng quyền và trách nhiệm của cơ quan quản lý nhà nước, của người quyết định đầu tư, cơ quan chuyên môn về xây dựng;</p>
+<p>quyền và nghĩa vụ của chủ đầu tư, các tổ chức, cá nhân có liên quan đến quản lý chi phí đầu tư xây dựng, phù hợp với trình tự thực hiện đầu tư xây dựng theo quy định tại khoản 1 Điều 50 Luật Xây dựng.</p>
+<p class="khoan">3. Nhà nước ban hành, hướng dẫn, kiểm tra việc thực hiện các quy định pháp luật về quản lý chi phí đầu tư xây dựng; quy định các công cụ cần thiết để chủ đầu tư và các chủ thể có liên quan áp dụng, tham khảo trong công tác quản lý chi phí đầu tư xây dựng, gồm: định mức xây dựng, giá xây dựng công trình, suất vốn đầu tư xây dựng, chỉ số giá xây dựng; giá vật liệu xây dựng, giá ca máy và thiết bị thi công, đơn giá nhân công xây dựng; thông tin, dữ liệu về chi phí đầu tư xây dựng các dự án, công trình xây dựng; các phương pháp xác định và quản lý chi phí đầu tư xây dựng, đo bóc khối lượng, kiểm soát chi phí, định mức xây dựng, giá xây dựng công trình, suất vốn đầu tư xây dựng, chỉ số giá xây dựng.</p>
+<p class="khoan">4. Các dự án, công trình xây dựng đặc thù áp dụng các quy định tại Nghị định quy định chi tiết một số nội dung về quản lý dự án đầu tư xây dựng và các cơ chế đặc thù theo quy định của Chính phủ, quyết định của Thủ tướng Chính phủ để xác định và quản lý chi phí đầu tư xây dựng.</p>
+<p class="khoan">5. Các dự án, công trình xây dựng phục vụ quốc phòng, an ninh, thẩm quyền, trình tự thẩm định tổng mức đầu tư xây dựng trong Báo cáo nghiên cứu khả thi đầu tư xây dựng, Báo cáo kinh tế - kỹ thuật đầu tư xây dựng, thẩm quyền, trình tự thẩm định, phê duyệt dự toán xây dựng trong thiết kế xây dựng triển khai sau thiết kế cơ sở thực hiện theo quy định của Bộ trưởng Bộ Quốc phòng, Bộ trưởng Bộ Công an.</p>
+<p class="khoan">6. Dự án, công trình xây dựng thuộc các Chương trình mục tiêu quốc gia áp dụng nguyên tắc, phương pháp xác định chi phí đầu tư xây dựng quy định tại Nghị định này và pháp luật có liên quan phù hợp với đặc thù về tính chất và điều kiện thực hiện công trình thuộc Chương trình.</p>
+<p class="khoan">7. Các dự án, công trình đầu tư xây dựng tại nước ngoài thực hiện quản lý đầu tư xây dựng theo các nguyên tắc quy định tại Nghị định quy định chi tiết một số nội dung về quản lý dự án đầu tư xây dựng.</p>
+<h2 id="chuong-ii"><a class="neo" href="#chuong-ii">#</a>Chương II<br><span>SƠ BỘ TỔNG MỨC ĐẦU TƯ XÂY DỰNG,</span></h2>
+<p>TỔNG MỨC ĐẦU TƯ XÂY DỰNG</p>
+<h3 id="d4"><a class="neo" href="#d4">#</a>Điều 4. Xác định, thẩm định, phê duyệt sơ bộ tổng mức đầu tư xây dựng</h3>
+<p class="khoan">1. Sơ bộ tổng mức đầu tư xây dựng là ước tính chi phí đầu tư xây dựng của dự án trong Báo cáo nghiên cứu tiền khả thi đầu tư xây dựng. Nội dung sơ bộ tổng mức đầu tư, gồm: chi phí bồi thường, hỗ trợ và tái định cư (nếu có); chi phí xây dựng; chi phí thiết bị; chi phí quản lý dự án; chi phí tư vấn đầu tư xây dựng; chi phí khác; chi phí dự phòng.</p>
+<p class="khoan">2. Sơ bộ tổng mức đầu tư xây dựng được ước tính trên cơ sở quy mô, công suất hoặc năng lực phục vụ theo phương án thiết kế sơ bộ của dự án và suất vốn đầu tư xây dựng hoặc dữ liệu chi phí của các dự án tương tự về loại, cấp công trình, quy mô, công suất hoặc năng lực phục vụ, tính chất dự án đã thực hiện, có sự phân tích, đánh giá để điều chỉnh quy đổi về mặt bằng giá thị trường phù hợp với địa điểm xây dựng, bổ sung những chi phí cần thiết khác của dự án.</p>
+<p class="khoan">3. Việc thẩm định, phê duyệt sơ bộ tổng mức đầu tư xây dựng thực hiện đồng thời với việc thẩm định, phê duyệt Báo cáo nghiên cứu tiền khả thi đầu tư xây dựng theo quy định của pháp luật về đầu tư công, đầu tư theo phương thức đối tác công tư, quản lý, sử dụng vốn nhà nước vào sản xuất, kinh doanh tại doanh nghiệp và pháp luật khác có liên quan.</p>
+<h3 id="d5"><a class="neo" href="#d5">#</a>Điều 5. Nội dung tổng mức đầu tư xây dựng</h3>
+<p class="khoan">1. Tổng mức đầu tư xây dựng là toàn bộ chi phí đầu tư xây dựng của dự án được xác định phù hợp với thiết kế cơ sở và các nội dung khác của Báo cáo nghiên cứu khả thi đầu tư xây dựng.</p>
+<p class="khoan">2. Nội dung tổng mức đầu tư xây dựng, gồm: chi phí bồi thường, hỗ trợ và tái định cư (nếu có); chi phí xây dựng; chi phí thiết bị; chi phí quản lý dự án; chi phí tư vấn đầu tư xây dựng; chi phí khác; chi phí dự phòng và được quy định cụ thể như sau:</p>
+<p class="diem">a) Chi phí bồi thường, hỗ trợ và tái định cư gồm: chi phí bồi thường về đất, nhà, công trình trên đất, các tài sản gắn liền với đất, trên mặt nước và chi phí bồi thường khác theo quy định; các khoản hỗ trợ khi nhà nước thu hồi đất; chi phí tái định cư; chi phí tổ chức bồi thường, hỗ trợ và tái định cư; chi phí sử dụng đất, thuê đất tính trong thời gian xây dựng (nếu có); chi phí di dời, hoàn trả cho phần hạ tầng kỹ thuật đã được đầu tư xây dựng phục vụ giải phóng mặt bằng (nếu có) và các chi phí có liên quan khác;</p>
+<p class="diem">b) Chi phí xây dựng gồm: chi phí xây dựng các công trình, hạng mục công trình của dự án; công trình, hạng mục công trình xây dựng tạm, phụ trợ phục vụ thi công; chi phí phá dỡ các công trình xây dựng không thuộc phạm vi của công tác phá dỡ giải phóng mặt bằng đã được xác định trong chi phí bồi thường, hỗ trợ và tái định cư;</p>
+<p class="diem">c) Chi phí thiết bị gồm: chi phí mua sắm thiết bị công trình và thiết bị công nghệ; chi phí quản lý mua sắm thiết bị (nếu có); chi phí mua bản quyền phần mềm sử dụng cho thiết bị công trình, thiết bị công nghệ (nếu có); chi phí đào tạo và chuyển giao công nghệ (nếu có); chi phí gia công, chế tạo thiết bị cần gia công, chế tạo (nếu có); chi phí lắp đặt, thí nghiệm, hiệu chỉnh; chi phí chạy thử thiết bị theo yêu cầu kỹ thuật (nếu có); chi phí vận chuyển; bảo hiểm; thuế và các loại phí; chi phí liên quan khác;</p>
+<p class="diem">d) Chi phí quản lý dự án là chi phí cần thiết để tổ chức quản lý việc thực hiện và thực hiện các công việc quản lý dự án từ giai đoạn chuẩn bị dự án, thực hiện dự án đến kết thúc xây dựng đưa công trình của dự án vào khai thác sử dụng và quyết toán vốn đầu tư xây dựng, được quy định chi tiết tại <a class="lk-dieu" href="#d30">Điều 30</a> Nghị định này;</p>
+<p class="diem">đ) Chi phí tư vấn đầu tư xây dựng là chi phí cần thiết để thực hiện các công việc tư vấn đầu tư xây dựng từ giai đoạn chuẩn bị dự án, thực hiện dự án đến kết thúc xây dựng đưa công trình của dự án vào khai thác sử dụng và quyết toán vốn đầu tư xây dựng, được quy định chi tiết tại <a class="lk-dieu" href="#d31">Điều 31</a> Nghị định này;</p>
+<p class="diem">e) Chi phí khác gồm các chi phí cần thiết để thực hiện dự án đầu tư xây dựng, gồm: chi phí rà phá bom mìn, vật nổ; chi phí di chuyển máy, thiết bị thi công đặc chủng đến và ra khỏi công trường; chi phí đảm bảo an toàn giao thông phục vụ thi công; chi phí hoàn trả hạ tầng kỹ thuật do bị ảnh hưởng khi thi công xây dựng; chi phí kho bãi chứa vật liệu; chi phí xây dựng nhà bao che cho máy, nền móng máy, hệ thống cấp điện, khí nén, hệ thống cấp nước tại hiện trường, lắp đặt, tháo dỡ một số loại máy; chi phí bảo hiểm công trình trong thời gian xây dựng; đăng kiểm chất lượng quốc tế, quan trắc biến dạng công trình; kiểm toán, thẩm tra, phê duyệt quyết toán vốn đầu tư; kiểm tra công tác nghiệm thu trong quá trình thi công xây dựng và khi nghiệm thu hoàn thành hạng mục công trình, công trình của cơ quan chuyên môn về xây dựng hoặc hội đồng do Thủ tướng Chính phủ thành lập; nghiên cứu khoa học công nghệ, áp dụng, sử dụng vật liệu mới liên quan đến dự án; vốn lưu động ban đầu đối với dự án đầu tư xây dựng nhằm mục đích kinh doanh, lãi vay trong thời gian xây dựng; chi phí cho quá trình chạy thử không tải và có tải dây chuyền công nghệ, sản xuất theo quy trình trước khi bàn giao (trừ giá trị sản phẩm thu hồi được); chi phí thẩm định Báo cáo nghiên cứu khả thi đầu tư xây dựng, Báo cáo kinh tế - kỹ thuật đầu tư xây dựng; các khoản thuế tài nguyên, phí và lệ phí theo quy định và các chi phí cần thiết khác để thực hiện dự án đầu tư xây dựng không thuộc quy định tại các điểm a, b, c, d, đ Điều này;</p>
+<p class="diem">g) Chi phí dự phòng gồm chi phí dự phòng cho khối lượng, công việc phát sinh và chi phí dự phòng cho yếu tố trượt giá trong thời gian thực hiện dự án.</p>
+<p class="khoan">3. Dự án chỉ yêu cầu lập Báo cáo kinh tế - kỹ thuật đầu tư xây dựng, tổng mức đầu tư xây dựng gồm dự toán xây dựng công trình theo quy định tại <a class="lk-dieu" href="#d11">Điều 11</a> Nghị định này, chi phí bồi thường, hỗ trợ và tái định cư (nếu có) và các chi phí liên quan tính chung cho dự án. Dự toán xây dựng công trình được xác định theo quy định tại <a class="lk-dieu" href="#d12">Điều 12</a> Nghị định này.</p>
+<h3 id="d6"><a class="neo" href="#d6">#</a>Điều 6. Xác định tổng mức đầu tư xây dựng</h3>
+<p class="khoan">1. Tổng mức đầu tư xây dựng được xác định theo các phương pháp sau:</p>
+<p class="diem">a) Phương pháp xác định từ khối lượng xây dựng tính theo thiết kế cơ sở và các yêu cầu cần thiết khác của dự án;</p>
+<p class="diem">b) Phương pháp xác định theo suất vốn đầu tư xây dựng;</p>
+<p class="diem">c) Phương pháp xác định từ dữ liệu về chi phí của các dự án, công trình tương tự đã thực hiện;</p>
+<p class="diem">d) Kết hợp các phương pháp quy định tại điểm a, b, c khoản này.</p>
+<p class="khoan">2. Phương pháp quy định tại điểm a khoản 1 Điều này là phương pháp cơ bản để xác định tổng mức đầu tư xây dựng đối với dự án, công trình có thiết kế cơ sở đủ điều kiện để xác định khối lượng các công tác xây dựng, nhóm loại công tác xây dựng, đơn vị kết cấu, bộ phận công trình và giá xây dựng công trình tương ứng.</p>
+<p class="khoan">3. Xác định tổng mức đầu tư xây dựng theo phương pháp quy định tại điểm a khoản 1 Điều này như sau:</p>
+<p class="diem">a) Chi phí bồi thường, hỗ trợ và tái định cư được xác định trên cơ sở phương án bồi thường, hỗ trợ và tái định cư của dự án và các chế độ, chính sách của Nhà nước có liên quan;</p>
+<p class="diem">b) Chi phí xây dựng được xác định trên cơ sở khối lượng công việc, công tác xây dựng; nhóm, loại công tác xây dựng, đơn vị kết cấu hoặc bộ phận công trình và giá xây dựng công trình tương ứng và một số chi phí có liên quan khác;</p>
+<p class="diem">c) Chi phí thiết bị được xác định trên cơ sở khối lượng, số lượng, chủng loại thiết bị hoặc hệ thống thiết bị theo phương án công nghệ, kỹ thuật, thiết bị được lựa chọn, giá mua thiết bị phù hợp giá thị trường và các chi phí khác có liên quan;</p>
+<p class="diem">d) Chi phí quản lý dự án được xác định theo quy định tại <a class="lk-dieu" href="#d30">Điều 30</a> Nghị định này;</p>
+<p class="diem">đ) Chi phí tư vấn đầu tư xây dựng được xác định theo quy định tại <a class="lk-dieu" href="#d31">Điều 31</a> Nghị định này;</p>
+<p class="diem">e) Chi phí khác được xác định bằng định mức tỷ lệ phần trăm (%) hoặc bằng phương pháp lập dự toán. Chi phí rà phá bom mìn, vật nổ được xác định theo quy định của Bộ trưởng Bộ Quốc phòng;</p>
+<p class="diem">g) Chi phí dự phòng cho khối lượng, công việc phát sinh được xác định bằng tỷ lệ phần trăm (%) trên tổng các khoản mục chi phí quy định tại điểm a, b, c, d, đ, e khoản này. Riêng tỷ lệ phần trăm đối với chi phí dự phòng cho yếu tố trượt giá được xác định trên cơ sở độ dài thời gian thực hiện dự án, kế hoạch thực hiện dự án và chỉ số giá xây dựng phù hợp với loại công trình xây dựng có tính đến các khả năng biến động giá trong nước và quốc tế.</p>
+<p class="khoan">4. Xác định tổng mức đầu tư xây dựng theo phương pháp quy định tại điểm b khoản 1 Điều này như sau:</p>
+<p>Tổng mức đầu tư xây dựng xác định trên cơ sở khối lượng, diện tích, công suất hoặc năng lực phục vụ theo thiết kế cơ sở và suất vốn đầu tư xây dựng tương ứng được công bố phù hợp với loại và cấp công trình, có sự đánh giá, quy đổi, tính toán về thời điểm lập tổng mức đầu tư xây dựng, địa điểm thực hiện dự án, bổ sung các chi phí cần thiết khác của dự án chưa được tính trong suất vốn đầu tư xây dựng phù hợp với điều kiện cụ thể của dự án, công trình.</p>
+<p class="khoan">5. Xác định tổng mức đầu tư xây dựng theo phương pháp quy định tại điểm c khoản 1 Điều này như sau:</p>
+<p>Tổng mức đầu tư xây dựng được xác định trên cơ sở khối lượng, diện tích, công suất hoặc năng lực phục vụ theo thiết kế cơ sở và dữ liệu về chi phí của các dự án, công trình tương tự đã thực hiện có cùng loại, cấp công trình, quy mô, công suất hoặc năng lực phục vụ. Các dữ liệu về chi phí sử dụng cần thực hiện quy đổi, tính toán về thời điểm lập tổng mức đầu tư xây dựng, địa điểm thực hiện dự án, bổ sung các chi phí cần thiết khác phù hợp với điều kiện cụ thể của dự án, công trình.</p>
+<p class="khoan">6. Căn cứ mức độ chi tiết thiết kế cơ sở của dự án, suất vốn đầu tư xây dựng được công bố, dữ liệu về chi phí của các dự án, công trình tương tự đã thực hiện, kết hợp hai hoặc cả ba phương pháp quy định tại điểm a, b, c khoản 1 Điều này để xác định tổng mức đầu tư xây dựng.</p>
+<h3 id="d7"><a class="neo" href="#d7">#</a>Điều 7. Thẩm tra, thẩm định tổng mức đầu tư xây dựng</h3>
+<p class="khoan">1. Thẩm định tổng mức đầu tư xây dựng là một nội dung của thẩm định Báo cáo nghiên cứu khả thi đầu tư xây dựng, Báo cáo kinh tế - kỹ thuật đầu tư xây dựng. Thẩm quyền thẩm định tổng mức đầu tư xây dựng được thực hiện theo quy định của Luật Xây dựng và Nghị định quy định chi tiết một số nội dung về quản lý dự án đầu tư xây dựng.</p>
+<p class="khoan">2. Nội dung chi tiết thẩm định tổng mức đầu tư xây dựng của cơ quan chuyên môn về xây dựng quy định tại điểm g khoản 2 Điều 58 Luật Xây dựng được sửa đổi, bổ sung tại khoản 15 Điều 1 Luật sửa đổi, bổ sung một số điều của Luật Xây dựng như sau:</p>
+<p class="diem">a) Sự đầy đủ, tính hợp lệ của hồ sơ trình thẩm định tổng mức đầu tư xây dựng; các căn cứ pháp lý để xác định tổng mức đầu tư xây dựng;</p>
+<p class="diem">b) Sự phù hợp của tổng mức đầu tư xây dựng với sơ bộ tổng mức đầu tư xây dựng đã được phê duyệt; phương pháp xác định tổng mức đầu tư xây dựng;</p>
+<p class="diem">c) Sự phù hợp của nội dung tổng mức đầu tư xây dựng quy định tại <a class="lk-dieu" href="#d5">Điều 5</a> Nghị định này với các nội dung và yêu cầu của dự án;</p>
+<p class="diem">d) Sự tuân thủ các quy định của pháp luật về áp dụng, tham khảo hệ thống định mức xây dựng, giá xây dựng công trình, các công cụ cần thiết khác do cơ quan nhà nước có thẩm quyền ban hành, công bố và việc vận dụng, tham khảo dữ liệu về chi phí của các dự án, công trình tương tự để xác định tổng mức đầu tư xây dựng.</p>
+<p class="khoan">3. Nội dung chi tiết thẩm định tổng mức đầu tư xây dựng của cơ quan hoặc tổ chức, cá nhân được người quyết định đầu tư giao chủ trì thẩm định quy định tại điểm a khoản 3 Điều 56 và điểm d khoản 1 Điều 57 Luật Xây dựng được sửa đổi, bổ sung tại khoản 13 và 14 Điều 1 Luật sửa đổi, bổ sung một số điều của Luật Xây dựng như sau:</p>
+<p class="diem">a) Sự đầy đủ, tính hợp lệ của hồ sơ trình thẩm định tổng mức đầu tư xây dựng; kiểm tra kết quả thẩm tra tổng mức đầu tư xây dựng của tổ chức tư vấn (nếu có);</p>
+<p class="diem">b) Kết quả hoàn thiện, bổ sung hồ sơ trình thẩm định tổng mức đầu tư xây dựng theo các kiến nghị của cơ quan chuyên môn về xây dựng quy định tại khoản 2 Điều này (nếu có) và các ý kiến giải trình;</p>
+<p class="diem">c) Sự phù hợp, đầy đủ của việc xác định khối lượng hoặc quy mô, công suất, năng lực phục vụ tính toán trong tổng mức đầu tư xây dựng so với thiết kế cơ sở của dự án;</p>
+<p class="diem">d) Xác định giá trị tổng mức đầu tư xây dựng đảm bảo tính đúng, tính đủ theo quy định, phù hợp với yêu cầu thiết kế, điều kiện xây dựng, mặt bằng giá thị trường và kế hoạch thực hiện dự án;</p>
+<p class="diem">đ) Phân tích nguyên nhân tăng, giảm và đánh giá việc bảo đảm hiệu quả đầu tư của dự án theo giá trị tổng mức đầu tư xây dựng xác định sau thẩm định.</p>
+<p class="khoan">4. Đối với dự án sử dụng vốn nhà nước ngoài đầu tư công không thuộc đối tượng quy định tại điểm c khoản 1 Điều 58 của Luật Xây dựng được sửa đổi bổ, sung tại khoản 14 Điều 1 Luật sửa đổi, bổ sung một số điều của Luật Xây dựng, người quyết định đầu tư thẩm định các nội dung quy định tại khoản 2, 3 Điều này.</p>
+<p class="khoan">5. Đối với dự án chỉ yêu cầu lập Báo cáo kinh tế - kỹ thuật đầu tư xây dựng, người quyết định đầu tư thẩm định các nội dung quy định tại khoản 3, 4 <a class="lk-dieu" href="#d13">Điều 13</a> Nghị định này.</p>
+<p class="khoan">6. Việc thẩm tra phục vụ thẩm định tổng mức đầu tư xây dựng thực hiện theo quy định về thẩm tra phục vụ thẩm định dự án tại Nghị định quy định chi tiết một số nội dung về quản lý dự án đầu tư xây dựng.</p>
+<p class="khoan">7. Chi phí cho tổ chức, cá nhân tham gia thẩm định được trích từ phí, chi phí thẩm định Báo cáo nghiên cứu khả thi đầu tư xây dựng, Báo cáo kinh tế - kỹ thuật đầu tư xây dựng.</p>
+<p class="khoan">8. Bộ Xây dựng quy định chi phí thẩm định, thẩm tra Báo cáo nghiên cứu khả thi đầu tư xây dựng, Báo cáo kinh tế - kỹ thuật đầu tư xây dựng. Bộ Tài chính quy định phí thẩm định dự án đầu tư xây dựng.</p>
+<h3 id="d8"><a class="neo" href="#d8">#</a>Điều 8. Phê duyệt tổng mức đầu tư xây dựng</h3>
+<p class="khoan">1. Phê duyệt tổng mức đầu tư xây dựng là một nội dung của quyết định đầu tư xây dựng. Thẩm quyền quyết định đầu tư xây dựng theo quy định tại Điều 60 Luật Xây dựng được sửa đổi, bổ sung tại khoản 17 Điều 1 Luật sửa đổi, bổ sung một số điều của Luật Xây dựng.</p>
+<p class="khoan">2. Tổng mức đầu tư xây dựng được phê duyệt là chi phí tối đa để thực hiện dự án đầu tư xây dựng.</p>
+<h3 id="d9"><a class="neo" href="#d9">#</a>Điều 9. Điều chỉnh tổng mức đầu tư xây dựng</h3>
+<p class="khoan">1. Tổng mức đầu tư xây dựng đã phê duyệt được điều chỉnh theo quy định tại khoản 5 Điều 134 Luật Xây dựng và điểm đ khoản 18 Điều 1 Luật sửa đổi, bổ sung một số điều của Luật Xây dựng.</p>
+<p class="khoan">2. Tổng mức đầu tư xây dựng điều chỉnh gồm phần tổng mức đầu tư không điều chỉnh và phần tổng mức đầu tư điều chỉnh. Các nội dung liên quan đến phần tổng mức đầu tư xây dựng điều chỉnh phải được thẩm định theo quy định tại <a class="lk-dieu" href="#d7">Điều 7</a> Nghị định này. Thẩm quyền thẩm định, phê duyệt tổng mức đầu tư xây dựng điều chỉnh thực hiện theo quy định về thẩm quyền thẩm định, phê duyệt dự án điều chỉnh tại Nghị định quy định chi tiết một số nội dung về quản lý dự án đầu tư xây dựng.</p>
+<h3 id="d10"><a class="neo" href="#d10">#</a>Điều 10. Thẩm định, phê duyệt chi phí chuẩn bị dự án</h3>
+<p class="khoan">1. Chi phí chuẩn bị dự án gồm chi phí để thực hiện các công việc: khảo sát xây dựng; lập, thẩm định Báo cáo nghiên cứu tiền khả thi đầu tư xây dựng, chấp thuận chủ trương đầu tư (nếu có); lập, thẩm định Báo cáo nghiên cứu khả thi đầu tư xây dựng, Báo cáo kinh tế - kỹ thuật đầu tư xây dựng và các công việc cần thiết khác liên quan đến chuẩn bị dự án.</p>
+<p class="khoan">2. Cơ quan, tổ chức được giao nhiệm vụ chuẩn bị dự án hoặc chủ đầu tư (trong trường hợp đã xác định được chủ đầu tư) tổ chức lập, thẩm định và phê duyệt dự toán chi phí chuẩn bị dự án quy định tại khoản 1 Điều này, trừ các trường hợp quy định tại khoản 3, 4 Điều này.</p>
+<p class="khoan">3. Đối với dự án quan trọng quốc gia sử dụng vốn đầu tư công, việc lập, thẩm định và phê duyệt dự toán chi phí chuẩn bị dự án quy định tại khoản 1 Điều này thực hiện theo quy định của pháp luật về đầu tư công.</p>
+<p class="khoan">4. Đối với dự toán chi phí thuê tư vấn nước ngoài thực hiện công việc nêu tại khoản 1 Điều này thì thẩm quyền thẩm định, phê duyệt dự toán thực hiện theo quy định tại khoản 4 <a class="lk-dieu" href="#d32">Điều 32</a> Nghị định này.</p>
+<p class="khoan">5. Dự toán chi phí chuẩn bị dự án quy định tại khoản 1 Điều này sau khi được phê duyệt được cập nhật vào tổng mức đầu tư xây dựng.</p>
+<h2 id="chuong-iii"><a class="neo" href="#chuong-iii">#</a>Chương III<br><span>DỰ TOÁN XÂY DỰNG</span></h2>
+<h2 id="muc-1"><a class="neo" href="#muc-1">#</a>Mục 1<br><span>DỰ TOÁN XÂY DỰNG CÔNG TRÌNH</span></h2>
+<h3 id="d11"><a class="neo" href="#d11">#</a>Điều 11. Nội dung dự toán xây dựng công trình</h3>
+<p class="khoan">1. Dự toán xây dựng công trình là toàn bộ chi phí cần thiết dự tính để xây dựng công trình được xác định theo thiết kế xây dựng triển khai sau thiết kế cơ sở hoặc thiết kế bản vẽ thi công trong trường hợp dự án chỉ yêu cầu lập Báo cáo kinh tế - kỹ thuật đầu tư xây dựng.</p>
+<p class="khoan">2. Nội dung dự toán xây dựng công trình gồm: chi phí xây dựng, chi phí thiết bị, chi phí quản lý dự án, chi phí tư vấn đầu tư xây dựng, chi phí khác và chi phí dự phòng. Các khoản mục chi phí trên được quy định chi tiết tại các điểm b, c, d, đ, e, g khoản 2 <a class="lk-dieu" href="#d5">Điều 5</a> Nghị định này, trừ các chi phí tư vấn đầu tư xây dựng, chi phí khác tính chung cho cả dự án.</p>
+<p class="khoan">3. Đối với dự án có nhiều công trình, chủ đầu tư xác định tổng dự toán để quản lý chi phí đầu tư xây dựng trong trường hợp cần thiết. Tổng dự toán gồm các dự toán xây dựng công trình và chi phí tư vấn, chi phí khác, chi phí dự phòng tính chung cho cả dự án.</p>
+<h3 id="d12"><a class="neo" href="#d12">#</a>Điều 12. Xác định dự toán xây dựng công trình</h3>
+<p class="khoan">1. Dự toán xây dựng công trình được xác định theo khối lượng tính toán từ thiết kế xây dựng triển khai sau thiết kế cơ sở hoặc thiết kế bản vẽ thi công trong trường hợp dự án chỉ yêu cầu lập Báo cáo kinh tế - kỹ thuật đầu tư xây dựng, các chỉ dẫn kỹ thuật, yêu cầu công việc phải thực hiện, kế hoạch thực hiện của công trình, điều kiện thi công, biện pháp thi công của công trình và định mức xây dựng, giá xây dựng công trình, chỉ số giá xây dựng, các quy định khác có liên quan được áp dụng phù hợp với điều kiện thực hiện cụ thể của công trình. Các khoản mục chi phí trong dự toán xây dựng công trình được xác định theo quy định tại khoản 2, 3, 4, 5, 6, 7 Điều này.</p>
+<p class="khoan">2. Chi phí xây dựng gồm: chi phí trực tiếp, chi phí gián tiếp, thu nhập chịu thuế tính trước và thuế giá trị gia tăng, được xác định như sau:</p>
+<p class="diem">a) Chi phí trực tiếp (gồm: chi phí vật liệu, chi phí nhân công, chi phí máy và thiết bị thi công) được xác định theo khối lượng và đơn giá xây dựng chi tiết hoặc theo khối lượng và giá xây dựng tổng hợp của nhóm, loại công tác xây dựng, đơn vị kết cấu hoặc bộ phận công trình.</p>
+<p>Trường hợp chi phí trực tiếp được xác định theo khối lượng và đơn giá xây dựng chi tiết: khối lượng được xác định theo công việc, công tác xây dựng; đơn giá xây dựng chi tiết được xác định như quy định tại khoản 2 <a class="lk-dieu" href="#d24">Điều 24</a> Nghị định này.</p>
+<p>Trường hợp chi phí trực tiếp xác định theo khối lượng và giá xây dựng tổng hợp của nhóm, loại công tác xây dựng, đơn vị kết cấu hoặc bộ phận công trình: khối lượng được xác định phù hợp với nhóm loại công tác xây dựng, đơn vị kết cấu hoặc bộ phận công trình; giá công tác, nhóm loại công tác xây dựng, đơn vị kết cấu, bộ phận công trình xác định như quy định tại khoản 3 <a class="lk-dieu" href="#d24">Điều 24</a> Nghị định này.</p>
+<p class="diem">b) Chi phí gián tiếp gồm chi phí chung, chi phí nhà tạm để ở và điều hành thi công và chi phí cho một số công việc không xác định được khối lượng từ thiết kế. Chi phí gián tiếp được xác định bằng định mức tỷ lệ phần trăm (%) theo quy định;</p>
+<p class="diem">c) Thu nhập chịu thuế tính trước được xác định bằng định mức tỷ lệ phần trăm (%);</p>
+<p class="diem">d) Thuế giá trị gia tăng theo quy định.</p>
+<p class="khoan">3. Chi phí thiết bị được xác định như sau:</p>
+<p class="diem">a) Chi phí mua sắm thiết bị được xác định theo khối lượng, số lượng, chủng loại thiết bị từ thiết kế (công nghệ, xây dựng), danh mục thiết bị trong dự án được duyệt và giá mua thiết bị tương ứng;</p>
+<p class="diem">b) Chi phí gia công, chế tạo thiết bị (nếu có) được xác định bằng cách lập dự toán trên cơ sở khối lượng, số lượng thiết bị cần gia công, chế tạo và đơn giá gia công, chế tạo tương ứng; theo hợp đồng gia công, chế tạo, báo giá của đơn vị sản xuất, cung ứng hoặc trên cơ sở giá gia công, chế tạo thiết bị tương tự của công trình đã thực hiện;</p>
+<p class="diem">c) Các chi phí còn lại thuộc chi phí thiết bị như quy định tại điểm c khoản 2 <a class="lk-dieu" href="#d5">Điều 5</a> Nghị định này xác định bằng phương pháp lập dự toán hoặc trên cơ sở định mức chi phí do cơ quan nhà nước có thẩm quyền ban hành.</p>
+<p class="khoan">4. Chi phí quản lý dự án được xác định theo quy định tại <a class="lk-dieu" href="#d30">Điều 30</a> Nghị định này.</p>
+<p class="khoan">5. Chi phí tư vấn đầu tư xây dựng được xác định theo quy định tại <a class="lk-dieu" href="#d31">Điều 31</a> Nghị định này.</p>
+<p class="khoan">6. Chi phí khác được xác định trên cơ sở định mức chi phí do cơ quan nhà nước có thẩm quyền ban hành hoặc bằng phương pháp lập dự toán.</p>
+<p class="khoan">7. Chi phí dự phòng gồm chi phí dự phòng cho khối lượng, công việc phát sinh và chi phí dự phòng cho yếu tố trượt giá, được tính bằng tỷ lệ phần trăm (%) trên tổng các chi phí quy định tại khoản 2, 3, 4, 5, 6 Điều này. Riêng tỷ lệ phần trăm (%) đối với chi phí dự phòng cho yếu tố trượt giá được xác định trên cơ sở thời gian xây dựng công trình theo kế hoạch thực hiện dự án, chỉ số giá xây dựng phù hợp với loại công trình xây dựng và có tính đến các khả năng biến động giá trong nước và quốc tế.</p>
+<h3 id="d13"><a class="neo" href="#d13">#</a>Điều 13. Thẩm tra, thẩm định dự toán xây dựng công trình</h3>
+<p class="khoan">1. Việc thẩm định dự toán xây dựng công trình được thực hiện đồng thời với việc thẩm định bước thiết kế xây dựng triển khai sau thiết kế cơ sở theo quy định tại Nghị định quy định chi tiết một số nội dung về quản lý dự án đầu tư xây dựng.</p>
+<p class="khoan">2. Thẩm quyền thẩm định dự toán xây dựng công trình được thực hiện theo quy định của Luật Xây dựng và Nghị định quy định chi tiết một số nội dung về quản lý dự án đầu tư xây dựng.</p>
+<p class="khoan">3. Nội dung thẩm định dự toán xây dựng công trình của cơ quan chuyên môn về xây dựng quy định tại điểm d khoản 2 Điều 83a Luật Xây dựng được bổ sung tại khoản 26 Điều 1 Luật sửa đổi, bổ sung một số điều của Luật Xây dựng, gồm:</p>
+<p class="diem">a) Sự đầy đủ, tính hợp lệ của hồ sơ trình thẩm định dự toán xây dựng công trình; các căn cứ pháp lý để xác định dự toán xây dựng công trình;</p>
+<p class="diem">b) Sự phù hợp của dự toán xây dựng công trình với tổng mức đầu tư xây dựng đã được phê duyệt; phương pháp xác định dự toán xây dựng công trình;</p>
+<p class="diem">c) Sự phù hợp của nội dung dự toán xây dựng công trình theo quy định tại <a class="lk-dieu" href="#d11">Điều 11</a> Nghị định này với các nội dung và yêu cầu của dự án;</p>
+<p class="diem">d) Sự tuân thủ các quy định của pháp luật về việc áp dụng, tham khảo hệ thống định mức xây dựng, giá xây dựng công trình và các công cụ cần thiết khác theo quy định do cơ quan nhà nước có thẩm quyền ban hành, công bố;</p>
+<p>về việc vận dụng, tham khảo dữ liệu về chi phí của công trình tương tự và các công cụ cần thiết khác để xác định dự toán xây dựng công trình;</p>
+<p class="diem">đ) Danh mục định mức dự toán mới, định mức dự toán điều chỉnh (nếu có) và phương pháp xác định; xác định danh mục các định mức cần tổ chức khảo sát trong quá trình thi công xây dựng.</p>
+<p class="khoan">4. Nội dung thẩm định dự toán xây dựng công trình của chủ đầu tư quy định tại điểm c khoản 1 Điều 83 Luật Xây dựng được sửa đổi, bổ sung bởi khoản 25 Điều 1 Luật sửa đổi, bổ sung một số điều của Luật Xây dựng, gồm:</p>
+<p class="diem">a) Sự đầy đủ của hồ sơ dự toán xây dựng công trình trình thẩm định;</p>
+<p>kiểm tra kết quả thẩm tra dự toán xây dựng công trình của tổ chức tư vấn (nếu có);</p>
+<p class="diem">b) Kết quả hoàn thiện, bổ sung hồ sơ trình thẩm định dự toán xây dựng công trình (nếu có) theo kiến nghị của cơ quan chuyên môn về xây dựng đối với các trường hợp dự toán xây dựng công trình được cơ quan chuyên môn về xây dựng thẩm định quy định tại khoản 3 Điều này (nếu có) và các ý kiến giải trình;</p>
+<p class="diem">c) Sự phù hợp, đầy đủ của việc xác định khối lượng công tác xây dựng, chủng loại và số lượng thiết bị tính toán trong dự toán xây dựng công trình so với thiết kế;</p>
+<p class="diem">d) Xác định giá trị dự toán xây dựng công trình đảm bảo tính đúng, tính đủ theo quy định; phù hợp với giá trị tổng mức đầu tư xây dựng; phù hợp với yêu cầu kỹ thuật, công nghệ xây dựng, điều kiện thi công, biện pháp thi công xây dựng định hướng, tiến độ thi công công trình và mặt bằng giá thị trường;</p>
+<p class="diem">đ) Phân tích, đánh giá mức độ, nguyên nhân tăng, giảm của các khoản mục chi phí so với giá trị dự toán xây dựng công trình đề nghị thẩm định;</p>
+<p class="diem">e) Đối với các dự án sử dụng vốn nhà nước ngoài đầu tư công không thuộc đối tượng phải được cơ quan chuyên môn về xây dựng thẩm định, chủ đầu tư thẩm định các nội dung quy định tại khoản 3 Điều này và các điểm a, b, c, d, đ khoản này.</p>
+<p class="khoan">5. Nội dung thẩm định dự toán xây dựng công trình đối với công trình xây dựng thuộc dự án PPP:</p>
+<p class="diem">a) Đối với các công trình xây dựng thuộc dự án PPP thành phần sử dụng vốn đầu tư công: cơ quan chuyên môn về xây dựng thẩm định các nội dung quy định tại khoản 3 Điều này; chủ đầu tư thẩm định các nội dung quy định tại khoản 4 Điều này và các nội dung quy định tại hợp đồng dự án PPP;</p>
+<p class="diem">b) Đối với các công trình xây dựng không sử dụng vốn đầu tư công thuộc dự án PPP: chủ đầu tư thẩm định theo nội dung quy định tại các khoản 3, 4 Điều này và các nội dung quy định tại hợp đồng dự án PPP.</p>
+<p class="khoan">6. Chủ đầu tư thẩm định dự toán chi phí các công việc chuẩn bị để lập thiết kế xây dựng triển khai sau thiết kế cơ sở và các chi phí tính chung cho cả dự án. Trường hợp dự toán các chi phí này đã được phê duyệt trong tổng mức đầu tư xây dựng, chủ đầu tư xem xét quyết định việc chuẩn xác lại nếu cần thiết. Trường hợp thuê tư vấn nước ngoài thì thẩm quyền thẩm định, phê duyệt dự toán chi phí thuê tư vấn nước ngoài thực hiện theo quy định tại khoản 4 <a class="lk-dieu" href="#d32">Điều 32</a> Nghị định này.</p>
+<p class="khoan">7. Việc thẩm tra phục vụ thẩm định dự toán xây dựng công trình thực hiện theo quy định tại Nghị định quy định chi tiết một số nội dung về quản lý dự án đầu tư xây dựng.</p>
+<p class="khoan">8. Chi phí cho tổ chức, cá nhân tham gia thẩm định được trích từ phí, chi phí thẩm định dự toán xây dựng.</p>
+<p class="khoan">9. Bộ Xây dựng quy định chi phí thẩm tra dự toán xây dựng. Bộ Tài chính quy định phí thẩm định dự toán xây dựng.</p>
+<h3 id="d14"><a class="neo" href="#d14">#</a>Điều 14. Phê duyệt dự toán xây dựng công trình</h3>
+<p class="khoan">1. Thẩm quyền phê duyệt dự toán xây dựng công trình theo quy định tại Điều 82 Luật Xây dựng được sửa đổi, bổ sung tại khoản 24, 25 Điều 1 Luật sửa đổi, bổ sung một số điều của Luật Xây dựng.</p>
+<p class="khoan">2. Chủ đầu tư phê duyệt dự toán chi phí các công việc chuẩn bị để lập thiết kế xây dựng triển khai sau thiết kế cơ sở và các chi phí tính chung cho cả dự án.</p>
+<p class="khoan">3. Quyết định phê duyệt dự toán xây dựng công trình và dự toán chi phí quy định tại khoản 2 Điều này được gửi cho người quyết định đầu tư.</p>
+<h3 id="d15"><a class="neo" href="#d15">#</a>Điều 15. Điều chỉnh dự toán xây dựng công trình</h3>
+<p class="khoan">1. Dự toán xây dựng công trình đã phê duyệt được điều chỉnh theo quy định tại khoản 4 Điều 135 Luật Xây dựng.</p>
+<p class="khoan">2. Dự toán xây dựng công trình điều chỉnh gồm phần dự toán xây dựng công trình không điều chỉnh và phần dự toán xây dựng công trình điều chỉnh. Các nội dung liên quan đến phần dự toán xây dựng công trình điều chỉnh phải được thẩm định theo quy định tại <a class="lk-dieu" href="#d13">Điều 13</a> Nghị định này.</p>
+<p class="khoan">3. Thẩm quyền thẩm định, phê duyệt dự toán xây dựng công trình điều chỉnh thực hiện theo quy định về thẩm quyền thẩm định, phê duyệt điều chỉnh thiết kế xây dựng triển khai sau thiết kế cơ sở tại Nghị định quy định chi tiết một số nội dung về quản lý dự án đầu tư xây dựng.</p>
+<p class="khoan">4. Trường hợp dự toán xây dựng công trình điều chỉnh vượt dự toán đã phê duyệt nhưng không vượt tổng mức đầu tư xây dựng đã được phê duyệt, chủ đầu tư tổ chức điều chỉnh, báo cáo người quyết định đầu tư chấp thuận trước khi phê duyệt.</p>
+<p class="khoan">5. Việc điều chỉnh dự toán không vượt dự toán đã phê duyệt nhưng làm thay đổi cơ cấu các khoản mục chi phí trong tổng mức đầu tư xây dựng thì chủ đầu tư tự tổ chức điều chỉnh, phê duyệt, báo cáo người quyết định đầu tư và chịu trách nhiệm về kết quả điều chỉnh.</p>
+<h2 id="muc-2"><a class="neo" href="#muc-2">#</a>Mục 2<br><span>DỰ TOÁN GÓI THẦU XÂY DỰNG</span></h2>
+<h3 id="d16"><a class="neo" href="#d16">#</a>Điều 16. Quy định chung về dự toán gói thầu xây dựng</h3>
+<p class="khoan">1. Dự toán gói thầu xây dựng (sau đây gọi là dự toán gói thầu) là toàn bộ chi phí cần thiết để thực hiện gói thầu được xác định cho từng gói thầu, phù hợp với kế hoạch lựa chọn nhà thầu trước khi tổ chức lựa chọn nhà thầu.</p>
+<p class="khoan">2. Dự toán gói thầu được xác định cho các gói thầu sau:</p>
+<p class="diem">a) Gói thầu thi công xây dựng;</p>
+<p class="diem">b) Gói thầu mua sắm thiết bị;</p>
+<p class="diem">c) Gói thầu lắp đặt thiết bị;</p>
+<p class="diem">d) Gói thầu tư vấn đầu tư xây dựng;</p>
+<p class="diem">đ) Gói thầu hỗn hợp.</p>
+<h3 id="d17"><a class="neo" href="#d17">#</a>Điều 17. Xác định dự toán gói thầu</h3>
+<p class="khoan">1. Dự toán gói thầu được xác định trên cơ sở các khoản mục chi phí thuộc phạm vi của từng gói thầu phù hợp với thiết kế, phạm vi, tính chất, đặc điểm, điều kiện cụ thể của gói thầu.</p>
+<p class="khoan">2. Đối với dự án thực hiện thiết kế kỹ thuật tổng thể (FEED) để triển khai hợp đồng thiết kế - mua sắm vật tư, thiết bị - thi công xây dựng công trình (EPC), dự toán gói thầu được xác định trên cơ sở các khoản mục chi phí thuộc phạm vi gói thầu xác định trên cơ sở thiết kế FEED.</p>
+<p class="khoan">3. Đối với dự án, công trình được người quyết định đầu tư cho phép triển khai thiết kế xây dựng triển khai sau thiết kế cơ sở theo từng gói thầu xây dựng, từng giai đoạn kế hoạch thực hiện dự án thì dự toán gói thầu được xác định trên cơ sở các khoản mục chi phí thuộc phạm vi gói thầu và thiết kế xây dựng tương ứng. Các khoản mục chi phí trong dự toán gói thầu được xác định như các khoản mục chi phí trong dự toán xây dựng công trình quy định tại <a class="lk-dieu" href="#d12">Điều 12</a> Nghị định này, phù hợp với phạm vi, tính chất, đặc điểm, điều kiện cụ thể của từng gói thầu.</p>
+<p class="khoan">4. Đối với dự án đã được phê duyệt dự toán xây dựng công trình, chủ đầu tư tự xác định dự toán gói thầu trên cơ sở các khoản mục chi phí thuộc phạm vi của gói thầu trong dự toán xây dựng công trình được duyệt nếu cần thiết.</p>
+<p class="khoan">5. Chi phí dự phòng trong dự toán gói thầu được xác định phù hợp với hình thức hợp đồng sử dụng cho gói thầu ghi trong kế hoạch lựa chọn nhà thầu.</p>
+<h3 id="d18"><a class="neo" href="#d18">#</a>Điều 18. Thẩm tra, thẩm định, phê duyệt dự toán gói thầu</h3>
+<p class="khoan">1. Việc thẩm tra, thẩm định dự toán gói thầu quy định tại khoản 2, 3 <a class="lk-dieu" href="#d17">Điều 17</a> Nghị định này thực hiện như đối với dự toán xây dựng công trình quy định tại <a class="lk-dieu" href="#d13">Điều 13</a> Nghị định này.</p>
+<p class="khoan">2. Chủ đầu tư phê duyệt dự toán gói thầu quy định tại khoản 2, 3, 4 <a class="lk-dieu" href="#d17">Điều 17</a> Nghị định này để thay thế giá gói thầu trong kế hoạch lựa chọn nhà thầu theo quy định của pháp luật về đấu thầu.</p>
+<p class="khoan">3. Chủ đầu tư tự thẩm định, phê duyệt dự toán gói thầu quy định tại điểm d khoản 2 <a class="lk-dieu" href="#d16">Điều 16</a> Nghị định này. Trường hợp thuê tư vấn nước ngoài thì thẩm quyền thẩm định, phê duyệt dự toán gói thầu tư vấn nước ngoài thực hiện theo quy định tại khoản 4 <a class="lk-dieu" href="#d32">Điều 32</a> Nghị định này.</p>
+<p class="khoan">4. Tùy theo đặc điểm, tính chất của gói thầu, việc điều chỉnh các khoản mục chi phí trong dự toán gói thầu quy định tại khoản 2, 3 <a class="lk-dieu" href="#d17">Điều 17</a> Nghị định này được thực hiện như quy định đối với điều chỉnh dự toán xây dựng công trình tại <a class="lk-dieu" href="#d15">Điều 15</a> Nghị định này.</p>
+<h3 id="d19"><a class="neo" href="#d19">#</a>Điều 19. Giá gói thầu xây dựng</h3>
+<p class="khoan">1. Giá gói thầu xây dựng là giá trị của gói thầu xây dựng được phê duyệt trong kế hoạch lựa chọn nhà thầu làm cơ sở để lựa chọn nhà thầu. Giá gói thầu xây dựng gồm toàn bộ chi phí cần thiết được tính đúng, tính đủ để thực hiện gói thầu xây dựng, kể cả chi phí dự phòng, phí, lệ phí và thuế.</p>
+<p class="khoan">2. Giá gói thầu được cập nhật trước ngày mở thầu theo quy định của pháp luật về đấu thầu nếu cần thiết.</p>
+<h2 id="chuong-iv"><a class="neo" href="#chuong-iv">#</a>Chương IV<br><span>ĐỊNH MỨC XÂY DỰNG, GIÁ XÂY DỰNG CÔNG TRÌNH</span></h2>
+<p>VÀ CHỈ SỐ GIÁ XÂY DỰNG</p>
+<h2 id="muc-1-2"><a class="neo" href="#muc-1-2">#</a>Mục 1<br><span>ĐỊNH MỨC XÂY DỰNG</span></h2>
+<h3 id="d20"><a class="neo" href="#d20">#</a>Điều 20. Hệ thống định mức xây dựng</h3>
+<p class="khoan">1. Hệ thống định mức xây dựng gồm định mức kinh tế - kỹ thuật và định mức chi phí. Định mức kinh tế - kỹ thuật gồm định mức cơ sở và định mức dự toán.</p>
+<p class="khoan">2. Định mức cơ sở gồm định mức sử dụng vật liệu, định mức năng suất lao động, định mức năng suất máy và thiết bị thi công được xác định phù hợp với yêu cầu kỹ thuật, quy chuẩn, tiêu chuẩn xây dựng và được sử dụng để xác định hoặc điều chỉnh định mức dự toán.</p>
+<p class="khoan">3. Định mức dự toán</p>
+<p class="diem">a) Định mức dự toán là mức hao phí cần thiết về vật liệu, nhân công, máy và thiết bị thi công được xác định phù hợp với yêu cầu kỹ thuật, điều kiện thi công và biện pháp thi công cụ thể để hoàn thành một đơn vị khối lượng công tác xây dựng công trình;</p>
+<p class="diem">b) Định mức dự toán được áp dụng, tham khảo để lập dự toán xây dựng, là căn cứ để xác định giá xây dựng công trình, làm cơ sở để lập và quản lý chi phí đầu tư xây dựng.</p>
+<p class="khoan">4. Định mức chi phí gồm: định mức tính bằng tỷ lệ phần trăm (%) và định mức tính bằng giá trị. Định mức chi phí là cơ sở để xác định giá xây dựng công trình, dự toán chi phí của một số loại công việc, chi phí trong đầu tư xây dựng như chi phí gián tiếp, thu nhập chịu thuế tính trước, chi phí quản lý dự án, chi phí tư vấn đầu tư xây dựng và một số nội dung chi phí khác.</p>
+<p class="khoan">5. Định mức dự toán cho các công tác xây dựng đặc thù của chuyên ngành, của địa phương là định mức cho các công tác chưa được quy định trong hệ thống định mức xây dựng do Bộ Xây dựng ban hành và chỉ xuất hiện trong các công trình xây dựng thuộc chuyên ngành quản lý hoặc tại địa phương.</p>
+<p class="khoan">6. Bộ Xây dựng tổ chức xây dựng, ban hành định mức xây dựng sử dụng chung trong phạm vi cả nước. Bộ quản lý công trình xây dựng chuyên ngành tổ chức xây dựng, ban hành định mức dự toán cho các công tác xây dựng đặc thù của chuyên ngành, Ủy ban nhân dân cấp tỉnh tổ chức xây dựng, ban hành định mức dự toán cho các công tác xây dựng đặc thù của địa phương.</p>
+<p class="khoan">7. Bộ quản lý công trình xây dựng chuyên ngành, Ủy ban nhân dân cấp tỉnh lập kế hoạch và tổ chức xây dựng định mức dự toán quy định tại khoản 5 Điều này, gửi Bộ Xây dựng cho ý kiến về phương pháp, căn cứ xây dựng định mức, sự phù hợp của kết quả tính toán các thành phần hao phí trước khi ban hành.</p>
+<p class="khoan">8. Việc áp dụng, tham khảo hệ thống định mức xây dựng thực hiện theo quy định tại khoản 3 Điều 136 Luật Xây dựng được sửa đổi, bổ sung tại khoản 51 Điều 1 Luật sửa đổi, bổ sung một số điều của Luật Xây dựng.</p>
+<p class="khoan">9. Hệ thống định mức xây dựng quy định tại Điều này được quản lý theo hệ thống mã hiệu theo quy định của Bộ trưởng Bộ Xây dựng.</p>
+<h3 id="d21"><a class="neo" href="#d21">#</a>Điều 21. Xác định định mức dự toán mới, điều chỉnh định mức dự toán để áp dụng cho công trình</h3>
+<p class="khoan">1. Việc xác định định mức dự toán mới cho công trình được thực hiện đối với các công tác xây dựng chưa được quy định hoặc đã được quy định nhưng sử dụng công nghệ thi công mới, biện pháp thi công, điều kiện thi công chưa quy định trong hệ thống định mức xây dựng đã được cơ quan nhà nước có thẩm quyền ban hành.</p>
+<p class="khoan">2. Việc điều chỉnh định mức dự toán được thực hiện đối với công tác xây dựng đã quy định trong hệ thống định mức xây dựng được cơ quan nhà nước có thẩm quyền ban hành nhưng chưa phù hợp với thiết kế, yêu cầu kỹ thuật, điều kiện thi công, biện pháp thi công của công trình.</p>
+<p class="khoan">3. Việc xác định định mức dự toán mới, điều chỉnh định mức dự toán thực hiện theo quy định của Bộ trưởng Bộ Xây dựng.</p>
+<p class="khoan">4. Trong quá trình lập dự toán xây dựng, việc xác định và quản lý các định mức dự toán mới, định mức dự toán điều chỉnh quy định tại khoản 1, 2 Điều này được thực hiện như sau:</p>
+<p class="diem">a) Tổ chức, cá nhân lập dự toán xây dựng có trách nhiệm lập danh mục các định mức dự toán mới, định mức dự toán cần điều chỉnh cho phù hợp với yêu cầu đặc thù của công trình và tổ chức xác định các hao phí định mức phù hợp với thiết kế, yêu cầu kỹ thuật, điều kiện thi công, biện pháp thi công dự kiến để phục vụ việc lập đơn giá, xác định dự toán xây dựng;</p>
+<p class="diem">b) Cơ quan chuyên môn về xây dựng thẩm định các nội dung liên quan theo quy định tại điểm đ khoản 3 <a class="lk-dieu" href="#d13">Điều 13</a> Nghị định này;</p>
+<p class="diem">c) Chủ đầu tư xem xét, quyết định việc sử dụng các định mức dự toán điều chỉnh, định mức dự toán mới cho công trình làm cơ sở xác định giá xây dựng công trình.</p>
+<p class="khoan">5. Trong quá trình thi công xây dựng, chủ đầu tư tổ chức khảo sát để xác định các định mức dự toán mới, định mức dự toán điều chỉnh quy định tại khoản 4 Điều này như sau:</p>
+<p class="diem">a) Tổ chức chuẩn xác lại các nội dung của định mức (gồm quy định áp dụng, thành phần công việc, thành phần hao phí, đơn vị tính, trị số định mức) trên cơ sở khảo sát, thu thập số liệu từ quá trình thi công thực tế;</p>
+<p class="diem">b) Kết quả xác định định mức được gửi về cơ quan chuyên môn về xây dựng phục vụ rà soát, hoàn thiện hệ thống định mức xây dựng quy định tại <a class="lk-dieu" href="#d20">Điều 20</a> Nghị định này để cập nhật vào hệ thống cơ sở dữ liệu quy định tại <a class="lk-dieu" href="#d28">Điều 28</a> Nghị định này.</p>
+<p class="khoan">6. Trường hợp chủ đầu tư có yêu cầu, Bộ Xây dựng hướng dẫn và có ý kiến đối với các định mức dự toán mới, cơ quan ban hành định mức hướng dẫn và có ý kiến đối với định mức dự toán điều chỉnh quy định tại khoản 4, 5 Điều này.</p>
+<p class="khoan">7. Chủ đầu tư được thuê tổ chức tư vấn quản lý chi phí đủ điều kiện năng lực theo quy định tại Nghị định quy định chi tiết một số nội dung về quản lý dự án đầu tư xây dựng để xác định, thẩm tra các định mức quy định tại khoản 5 Điều này.</p>
+<h3 id="d22"><a class="neo" href="#d22">#</a>Điều 22. Rà soát, cập nhật hệ thống định mức xây dựng do cơ quan quản lý nhà nước có thẩm quyền ban hành</h3>
+<p class="khoan">1. Bộ Xây dựng, Bộ quản lý công trình xây dựng chuyên ngành, Ủy ban nhân dân cấp tỉnh tổ chức rà soát và hướng dẫn việc áp dụng, tham khảo các định mức xây dựng đã ban hành, công bố theo thẩm quyền trước ngày Nghị định này có hiệu lực theo nguyên tắc:</p>
+<p class="diem">a) Hoàn thành việc rà soát, hủy bỏ các định mức không còn phù hợp, ban hành các định mức không phải điều chỉnh trước ngày 30 tháng 6 năm 2021;</p>
+<p class="diem">b) Tổ chức khảo sát, xác định các định mức cần điều chỉnh, bổ sung và ban hành trước ngày 31 tháng 12 năm 2021;</p>
+<p class="diem">c) Trong thời gian tổ chức rà soát, khảo sát, điều chỉnh định mức, Bộ Xây dựng, Bộ quản lý công trình xây dựng chuyên ngành, Ủy ban nhân dân cấp tỉnh chịu trách nhiệm hướng dẫn việc áp dụng, tham khảo các định mức do mình công bố, ban hành theo thẩm quyền và các công cụ cần thiết khác để lập và quản lý chi phí đầu tư xây dựng.</p>
+<p class="khoan">2. Hệ thống định mức xây dựng do Bộ Xây dựng, Bộ quản lý công trình xây dựng chuyên ngành và Ủy ban nhân dân cấp tỉnh ban hành phải được rà soát, cập nhật định kỳ 03 năm một lần kể từ ngày định mức được ban hành hoặc sớm hơn khi cần thiết.</p>
+<p class="khoan">3. Bộ Xây dựng chịu trách nhiệm về việc tổ chức, đôn đốc rà soát, cập nhật toàn bộ hệ thống định mức xây dựng và ban hành các quy định, hướng dẫn thực hiện công tác rà soát, cập nhật định mức xây dựng.</p>
+<p class="khoan">4. Các Bộ quản lý công trình xây dựng chuyên ngành, Ủy ban nhân dân cấp tỉnh thực hiện việc rà soát, cập nhật, ban hành định mức dự toán quy định tại khoản 6 Điều 20 như sau:</p>
+<p class="diem">a) Xác định danh mục, lập kế hoạch rà soát định mức hàng năm và gửi về Bộ Xây dựng để theo dõi phối hợp, kiểm tra trong quá trình thực hiện;</p>
+<p class="diem">b) Giao cơ quan chuyên môn về xây dựng trực thuộc tổ chức rà soát, thuê tổ chức, cá nhân đủ điều kiện năng lực hoạt động, hành nghề theo quy định tại Nghị định quy định chi tiết một số nội dung về quản lý dự án đầu tư xây dựng để thực hiện rà soát, xác định các định mức mới, định mức điều chỉnh, trình cấp có thẩm quyền ban hành theo quy định;</p>
+<p class="diem">c) Quyết định việc ban hành các định mức sau khi có ý kiến của Bộ Xây dựng như quy định tại khoản 7 <a class="lk-dieu" href="#d20">Điều 20</a> Nghị định này và gửi về Bộ Xây dựng để tổng hợp, cập nhật vào cơ sở dữ liệu.</p>
+<p class="khoan">5. Cơ quan chuyên môn về xây dựng theo phân cấp tổng hợp kết quả xây dựng định mức được quy định tại khoản 4, 5 <a class="lk-dieu" href="#d21">Điều 21</a> Nghị định này và các định mức quy định tại khoản 6 Điều này gửi về Bộ Xây dựng (đối với các định mức dự toán mới) và cơ quan ban hành định mức (đối với các định mức dự toán điều chỉnh) phục vụ việc rà soát, xem xét, quyết định cập nhật hệ thống định mức.</p>
+<p class="khoan">6. Khuyến khích các tổ chức, cá nhân tự tổ chức xác định các định mức dự toán mới, định mức dự toán điều chỉnh và gửi kết quả về cơ quan chuyên môn về xây dựng để phục vụ công tác quản lý nhà nước.</p>
+<h3 id="d23"><a class="neo" href="#d23">#</a>Điều 23. Kinh phí rà soát, cập nhật và xây dựng, điều chỉnh định mức xây dựng</h3>
+<p class="khoan">1. Kinh phí rà soát, cập nhật định mức xây dựng do Bộ Xây dựng, các Bộ quản lý công trình xây dựng chuyên ngành và Ủy ban nhân dân cấp tỉnh thực hiện gồm: kinh phí lập kế hoạch, tổ chức rà soát; khảo sát, xác định, thẩm định; cập nhật định mức mới, định mức điều chỉnh. Kinh phí này được bố trí từ nguồn ngân sách hàng năm.</p>
+<p class="khoan">2. Kinh phí cho việc xây dựng định mức mới, điều chỉnh định mức quy định tại khoản 4, 5 <a class="lk-dieu" href="#d21">Điều 21</a> Nghị định này được tính vào chi phí đầu tư xây dựng của dự án.</p>
+<h2 id="muc-2-2"><a class="neo" href="#muc-2-2">#</a>Mục 2<br><span>GIÁ XÂY DỰNG CÔNG TRÌNH VÀ CHỈ SỐ GIÁ XÂY DỰNG</span></h2>
+<h3 id="d24"><a class="neo" href="#d24">#</a>Điều 24. Giá xây dựng công trình</h3>
+<p class="khoan">1. Giá xây dựng công trình gồm đơn giá xây dựng chi tiết và giá xây dựng tổng hợp, làm cơ sở để xác định tổng mức đầu tư xây dựng, dự toán xây dựng.</p>
+<p class="diem">a) Đơn giá xây dựng chi tiết được xác định cho các công tác xây dựng;</p>
+<p class="diem">b) Giá xây dựng tổng hợp được xác định theo nhóm, loại công tác xây dựng, đơn vị kết cấu hoặc bộ phận công trình.</p>
+<p class="khoan">2. Đơn giá xây dựng chi tiết của công trình được xác định trên cơ sở định mức xây dựng, giá vật tư, vật liệu, cấu kiện xây dựng, giá nhân công, giá ca máy và thiết bị thi công và các yếu tố chi phí cần thiết khác phù hợp với mặt bằng giá thị trường khu vực xây dựng công trình tại thời điểm xác định và các quy định khác có liên quan hoặc theo đơn giá xây dựng công trình do Ủy ban nhân dân cấp tỉnh công bố hoặc được xác định trên cơ sở giá thị trường hoặc theo giá tương tự ở các công trình đã thực hiện.</p>
+<p class="khoan">3. Giá xây dựng tổng hợp của công trình được xác định trên cơ sở tổng hợp từ các đơn giá xây dựng chi tiết cho một đơn vị tính của nhóm công tác, đơn vị kết cấu, bộ phận công trình, theo giá được công bố của cơ quan nhà nước có thẩm quyền hoặc được xác định trên cơ sở giá thị trường hoặc theo giá tương tự ở các công trình đã thực hiện.</p>
+<h3 id="d25"><a class="neo" href="#d25">#</a>Điều 25. Suất vốn đầu tư xây dựng</h3>
+<p class="khoan">1. Suất vốn đầu tư xây dựng là mức chi phí cần thiết cho một đơn vị tính theo diện tích, thể tích, chiều dài hoặc công suất hoặc năng lực phục vụ của công trình theo thiết kế, là căn cứ để xác định sơ bộ tổng mức đầu tư xây dựng, tổng mức đầu tư xây dựng.</p>
+<p class="khoan">2. Suất vốn đầu tư xây dựng gồm: chi phí xây dựng; chi phí thiết bị; chi phí quản lý dự án; chi phí tư vấn đầu tư xây dựng; một số khoản mục chi phí khác và thuế giá trị gia tăng cho các chi phí nêu trên. Suất vốn đầu tư xây dựng chưa gồm chi phí dự phòng và chi phí thực hiện một số loại công việc theo yêu cầu riêng của dự án, công trình.</p>
+<h3 id="d26"><a class="neo" href="#d26">#</a>Điều 26. Quản lý giá xây dựng công trình, suất vốn đầu tư xây dựng</h3>
+<p class="khoan">1. Bộ Xây dựng hướng dẫn phương pháp xác định giá xây dựng công trình, suất vốn đầu tư xây dựng và công bố giá xây dựng tổng hợp, suất vốn đầu tư xây dựng theo định kỳ.</p>
+<p class="khoan">2. Ủy ban nhân dân cấp tỉnh công bố đơn giá xây dựng công trình của địa phương; phân cấp, ủy quyền cho Sở Xây dựng công bố các thông tin về giá xây dựng trên địa bàn tỉnh theo quy định tại điểm a, b khoản này như sau:</p>
+<p class="diem">a) Giá các loại vật liệu xây dựng, thiết bị công trình: công bố theo định kỳ hàng quý hoặc sớm hơn khi cần thiết;</p>
+<p class="diem">b) Đơn giá nhân công xây dựng, giá ca máy và thiết bị thi công, giá thuê máy và thiết bị thi công xây dựng: công bố theo định kỳ hàng năm hoặc sớm hơn khi cần thiết.</p>
+<p class="khoan">3. Chủ đầu tư sử dụng hệ thống giá xây dựng công trình quy định tại khoản 1, 2 Điều này làm cơ sở xác định tổng mức đầu tư xây dựng, dự toán xây dựng và quản lý chi phí đầu tư xây dựng hoặc tổ chức xác định giá xây dựng công trình phù hợp với yêu cầu kỹ thuật, điều kiện thi công, biện pháp thi công và kế hoạch thực hiện cụ thể của công trình.</p>
+<p class="khoan">4. Chủ đầu tư được thuê các tổ chức, cá nhân tư vấn quản lý chi phí đầu tư xây dựng có đủ điều kiện năng lực hoạt động, hành nghề theo quy định tại Nghị định quy định chi tiết một số nội dung về quản lý dự án đầu tư xây dựng thực hiện các công việc hoặc phần công việc liên quan tới việc xác định, thẩm tra giá xây dựng công trình được quy định tại khoản 3 Điều này.</p>
+<p class="khoan">5. Kinh phí cho việc thu thập số liệu, xác định và công bố giá xây dựng công trình, các thông tin về giá và suất vốn đầu tư xây dựng quy định tại khoản 1, 2 Điều này được bố trí từ nguồn ngân sách hàng năm.</p>
+<h3 id="d27"><a class="neo" href="#d27">#</a>Điều 27. Chỉ số giá xây dựng</h3>
+<p class="khoan">1. Chỉ số giá xây dựng là chỉ tiêu phản ánh mức độ biến động của giá xây dựng theo thời gian, làm cơ sở xác định, điều chỉnh sơ bộ tổng mức đầu tư xây dựng, tổng mức đầu tư xây dựng, dự toán xây dựng, giá gói thầu xây dựng, giá hợp đồng xây dựng, quy đổi vốn đầu tư xây dựng công trình và quản lý chi phí đầu tư xây dựng.</p>
+<p class="khoan">2. Chỉ số giá xây dựng gồm chỉ số giá xây dựng theo loại công trình, theo cơ cấu chi phí (gồm chỉ số giá phần xây dựng, chỉ số giá phần thiết bị, chỉ số giá phần chi phí khác), yếu tố chi phí (gồm chỉ số giá vật liệu xây dựng công trình, chỉ số giá nhân công xây dựng, chỉ số giá máy và thiết bị thi công xây dựng) và chỉ số giá của một số vật liệu chủ yếu.</p>
+<p class="khoan">3. Việc xây dựng, công bố chỉ số giá xây dựng được thực hiện như sau:</p>
+<p class="diem">a) Bộ Xây dựng hướng dẫn phương pháp xác định chỉ số giá xây dựng; xác định và công bố chỉ số giá xây dựng quốc gia theo năm;</p>
+<p class="diem">b) Sở Xây dựng tổ chức xác định chỉ số giá xây dựng trên địa bàn tỉnh theo phương pháp do Bộ Xây dựng hướng dẫn (gồm đủ các chỉ số giá quy định tại khoản 2 Điều này) làm cơ sở để Ủy ban nhân dân cấp tỉnh công bố hoặc phân cấp, ủy quyền cho Sở Xây dựng công bố theo định kỳ hàng quý, hàng năm hoặc sớm hơn khi cần thiết; đồng thời gửi về Bộ Xây dựng để theo dõi, quản lý.</p>
+<p class="khoan">4. Trường hợp sử dụng chỉ số giá xây dựng để điều chỉnh giá hợp đồng xây dựng, đối với các công trình chưa có trong danh mục chỉ số giá xây dựng do Bộ Xây dựng hoặc Ủy ban nhân dân cấp tỉnh công bố thì chủ đầu tư tổ chức xác định chỉ số giá theo phương pháp do Bộ Xây dựng hướng dẫn, gửi Bộ Xây dựng (đối với công trình xây dựng theo tuyến trên địa bàn 02 đơn vị hành chính cấp tỉnh trở lên) hoặc Ủy ban nhân dân cấp tỉnh (đối với công trình xây dựng trên địa bàn tỉnh) cho ý kiến về sự phù hợp của phương pháp xác định chỉ số giá xây dựng, tính đúng đắn, hợp lý của việc xác định chỉ số giá.</p>
+<p class="khoan">5. Chủ đầu tư được thuê tổ chức, cá nhân tư vấn quản lý chi phí đủ điều kiện năng lực hoạt động, hành nghề theo quy định tại Nghị định quy định chi tiết một số nội dung về quản lý dự án đầu tư xây dựng để tính toán chỉ số giá xây dựng tại khoản 4 Điều này.</p>
+<p class="khoan">6. Kinh phí cho việc thu thập số liệu, xác định và công bố chỉ số giá xây dựng quy định tại khoản 3 Điều này được bố trí từ nguồn ngân sách hàng năm.</p>
+<h2 id="muc-3"><a class="neo" href="#muc-3">#</a>Mục 3<br><span>CƠ SỞ DỮ LIỆU VỀ ĐỊNH MỨC XÂY DỰNG, GIÁ XÂY DỰNG</span></h2>
+<p>CÔNG TRÌNH VÀ CHỈ SỐ GIÁ XÂY DỰNG</p>
+<h3 id="d28"><a class="neo" href="#d28">#</a>Điều 28. Hệ thống cơ sở dữ liệu về định mức xây dựng, giá xây dựng công trình và chỉ số giá xây dựng</h3>
+<p class="khoan">1. Hệ thống cơ sở dữ liệu về định mức xây dựng, giá xây dựng công trình và chỉ số giá xây dựng (gọi tắt là hệ thống cơ sở dữ liệu) là một bộ phận của hệ thống thông tin, cơ sở dữ liệu quốc gia về hoạt động xây dựng theo Luật Xây dựng, gồm:</p>
+<p class="diem">a) Các thông tin, dữ liệu về định mức xây dựng, giá xây dựng công trình, suất vốn đầu tư xây dựng, chỉ số giá xây dựng do các cơ quan nhà nước có thẩm quyền ban hành hoặc công bố;</p>
+<p class="diem">b) Cơ sở dữ liệu về các dự án đầu tư xây dựng, hợp đồng xây dựng thu thập được thông qua các cuộc điều tra, khảo sát hoặc do các tổ chức, cá nhân cung cấp theo cơ chế phối hợp, chia sẻ thông tin và chế độ báo cáo thống kê định kỳ theo quy định của pháp luật;</p>
+<p class="diem">c) Cơ sở dữ liệu về giá các dịch vụ xây dựng, sản phẩm xây dựng, vật liệu và thiết bị xây dựng và các thông tin khác có liên quan do các tổ chức, cá nhân hoạt động xây dựng cung cấp hoặc thông qua điều tra, khảo sát.</p>
+<p class="khoan">2. Bộ Xây dựng chịu trách nhiệm xây dựng, quản lý, vận hành hệ thống cơ sở dữ liệu trên phạm vi cả nước, là đầu mối kết nối các hệ thống cơ sở dữ liệu của các Bộ quản lý công trình xây dựng chuyên ngành và địa phương; cung cấp thông tin, dữ liệu trong hệ thống cơ sở dữ liệu phục vụ công tác quản lý nhà nước và theo yêu cầu của các tổ chức, cá nhân để lập và quản lý chi phí đầu tư xây dựng theo quy định của pháp luật.</p>
+<p class="khoan">3. Bộ quản lý công trình xây dựng chuyên ngành, Ủy ban nhân dân cấp tỉnh có trách nhiệm xây dựng, quản lý, vận hành hệ thống cơ sở dữ liệu để phục vụ công tác quản lý nhà nước về chi phí đầu tư xây dựng trong lĩnh vực ngành, địa phương.</p>
+<p class="khoan">4. Nguyên tắc xây dựng và quản lý hệ thống cơ sở dữ liệu:</p>
+<p class="diem">a) Hệ thống cơ sở dữ liệu phải bảo đảm kết nối đồng bộ và phù hợp với các quy định của pháp luật; phục vụ kịp thời công tác quản lý nhà nước và đáp ứng yêu cầu phát triển kinh tế - xã hội;</p>
+<p class="diem">b) Các thông tin, dữ liệu trước khi cập nhật vào hệ thống cơ sở dữ liệu phải được kiểm tra, rà soát, đánh giá và phân loại phù hợp;</p>
+<p class="diem">c) Việc thu thập, bổ sung các thông tin, dữ liệu phải bảo đảm không trùng lặp, chồng chéo nhiệm vụ; có sự phối hợp chặt chẽ trong việc thu thập thông tin, dữ liệu; tận dụng tối đa nguồn thông tin, dữ liệu sẵn có;</p>
+<p class="diem">d) Thông tin, dữ liệu đã được kiểm tra, xử lý và cập nhật theo quy định trong hệ thống cơ sở dữ liệu có giá trị pháp lý như hồ sơ, văn bản dạng giấy;</p>
+<p class="diem">đ) Các cơ quan, tổ chức và cá nhân chịu trách nhiệm pháp lý đối với các thông tin, dữ liệu do mình cung cấp, cập nhật cho hệ thống cơ sở dữ liệu.</p>
+<h3 id="d29"><a class="neo" href="#d29">#</a>Điều 29. Quản lý hệ thống cơ sở dữ liệu</h3>
+<p class="khoan">1. Bộ Xây dựng có trách nhiệm xây dựng, quản lý, vận hành và kiểm soát toàn diện hệ thống cơ sở dữ liệu trên phạm vi cả nước:</p>
+<p class="diem">a) Xây dựng Quy chế quản lý, khai thác, sử dụng hệ thống cơ sở dữ liệu; cấp và quản lý tài khoản đăng nhập vào hệ thống cơ sở dữ liệu; kiểm soát nội dung được cập nhật, điều chỉnh, đăng tải trong hệ thống cơ sở dữ liệu;</p>
+<p class="diem">b) Hướng dẫn nội dung, phương pháp xây dựng cơ sở dữ liệu (gồm thu thập, tổng hợp, xử lý, cập nhật, lưu trữ thông tin, dữ liệu);</p>
+<p class="diem">c) Hướng dẫn việc khai thác, sử dụng hệ thống cơ sở dữ liệu;</p>
+<p class="diem">d) Xây dựng và hoàn thiện hệ thống mã hiệu, hệ thống phần mềm ứng dụng để quản lý hệ thống cơ sở dữ liệu.</p>
+<p class="khoan">2. Bộ quản lý công trình xây dựng chuyên ngành có trách nhiệm tổng hợp, cung cấp các định mức dự toán công tác xây dựng đặc thù của chuyên ngành; giá xây dựng công trình, giá vật liệu xây dựng, giá nhân công, giá máy và thiết bị thi công của chuyên ngành gửi Bộ Xây dựng để cập nhật vào hệ thống cơ sở dữ liệu.</p>
+<p class="khoan">3. Ủy ban nhân dân cấp tỉnh có trách nhiệm tổng hợp, cung cấp các định mức dự toán đối với các công tác xây dựng đặc thù của địa phương; giá xây dựng công trình, giá vật liệu xây dựng, giá nhân công, giá máy và thiết bị thi công, chỉ số giá xây dựng trên địa bàn gửi Bộ Xây dựng để cập nhật vào hệ thống cơ sở dữ liệu.</p>
+<p class="khoan">4. Người quyết định đầu tư các dự án sử dụng vốn đầu tư công, vốn nhà nước ngoài đầu tư công có trách nhiệm chỉ đạo chủ đầu tư gửi Bộ Xây dựng các thông tin, dữ liệu liên quan đến chi phí đầu tư xây dựng các dự án thuộc phạm vi quản lý để cập nhật vào hệ thống cơ sở dữ liệu.</p>
+<p class="khoan">5. Kinh phí cho việc xây dựng, quản lý, vận hành hệ thống cơ sở dữ liệu và thu thập, tổng hợp, xử lý, cập nhật thông tin được bố trí từ nguồn ngân sách hàng năm và các nguồn kinh phí huy động hợp pháp khác.</p>
+<h2 id="chuong-v"><a class="neo" href="#chuong-v">#</a>Chương V<br><span>CHI PHÍ QUẢN LÝ DỰ ÁN VÀ TƯ VẤN ĐẦU TƯ XÂY DỰNG</span></h2>
+<h3 id="d30"><a class="neo" href="#d30">#</a>Điều 30. Chi phí quản lý dự án</h3>
+<p class="khoan">1. Chi phí quản lý dự án được sử dụng để tổ chức quản lý việc thực hiện và thực hiện các công việc sau:</p>
+<p class="diem">a) Tổ chức quản lý việc thực hiện các công việc: giám sát công tác khảo sát xây dựng; tuyển chọn thiết kế kiến trúc công trình hoặc lựa chọn phương án thiết kế kiến trúc công trình; công tác bồi thường, hỗ trợ và tái định cư thuộc trách nhiệm của chủ đầu tư; lập, thẩm tra Báo cáo nghiên cứu khả thi đầu tư xây dựng hoặc Báo cáo kinh tế - kỹ thuật đầu tư xây dựng; lập, thẩm tra thiết kế xây dựng triển khai sau thiết kế cơ sở và dự toán xây dựng; lựa chọn nhà thầu trong hoạt động xây dựng; quản lý chất lượng, khối lượng, tiến độ, chi phí xây dựng, hợp đồng xây dựng; quản lý hệ thống thông tin công trình; thu thập và cung cấp thông tin dữ liệu phục vụ công tác quản lý chi phí đầu tư xây dựng theo yêu cầu của cơ quan nhà nước có thẩm quyền; đảm bảo an toàn lao động và vệ sinh môi trường của công trình; xác định định mức dự toán mới, điều chỉnh định mức dự toán cho công trình; xác định giá xây dựng công trình, chỉ số giá xây dựng công trình; kiểm tra chất lượng vật liệu, cấu kiện, sản phẩm xây dựng, thiết bị lắp đặt vào công trình; kiểm định chất lượng bộ phận công trình, hạng mục công trình, toàn bộ công trình và thí nghiệm chuyên ngành xây dựng theo yêu cầu; kiểm soát chi phí đầu tư xây dựng; lập báo cáo đánh giá tác động môi trường sơ bộ, báo cáo đánh giá tác động môi trường, quan trắc và giám sát môi trường trong quá trình thi công xây dựng theo quy định của pháp luật về bảo vệ môi trường; quy đổi vốn đầu tư xây dựng công trình sau khi hoàn thành được nghiệm thu, bàn giao đưa vào sử dụng; nghiệm thu, thanh toán, quyết toán hợp đồng; thanh toán, quyết toán vốn đầu tư xây dựng công trình; giám sát, đánh giá đầu tư; nghiệm thu, bàn giao công trình; khởi công, khánh thành (nếu có), tuyên truyền quảng cáo và tổ chức quản lý việc thực hiện các công việc cần thiết khác để phục vụ cho công tác quản lý dự án;</p>
+<p class="diem">b) Thực hiện các công việc: giám sát, đánh giá đầu tư; thẩm định thiết kế xây dựng triển khai sau thiết kế cơ sở và thẩm định dự toán xây dựng; xác định dự toán gói thầu xây dựng (trong trường hợp đã có dự toán xây dựng công trình được phê duyệt) và thực hiện các công việc cần thiết khác thuộc trách nhiệm của chủ đầu tư.</p>
+<p class="khoan">2. Nội dung chi phí quản lý dự án gồm tiền lương của cán bộ quản lý dự án; tiền công trả cho người lao động theo hợp đồng; các khoản phụ cấp lương; tiền thưởng; phúc lợi tập thể; các khoản đóng góp (bảo hiểm xã hội; bảo hiểm y tế; bảo hiểm thất nghiệp; kinh phí công đoàn, trích nộp khác theo quy định của pháp luật đối với cá nhân được hưởng lương từ dự án); ứng dụng khoa học công nghệ, đào tạo nâng cao năng lực cán bộ quản lý dự án; thanh toán các dịch vụ công cộng; vật tư văn phòng phẩm; thông tin, tuyên truyền, liên lạc; tổ chức hội nghị có liên quan đến dự án; công tác phí; thuê mướn, sửa chữa, mua sắm tài sản phục vụ quản lý dự án; chi phí khác và chi phí dự phòng.</p>
+<p class="khoan">3. Chi phí quản lý dự án là chi phí tối đa để quản lý dự án phù hợp với thời gian, phạm vi công việc đã được phê duyệt của dự án, được xác định trên cơ sở định mức tỷ lệ phần trăm (%) hoặc bằng cách lập dự toán phù hợp với hình thức tổ chức quản lý dự án, thời gian thực hiện dự án, quy mô và đặc điểm công việc quản lý dự án. Chi phí quản lý dự án được quản lý trên cơ sở dự toán được xác định hàng năm phù hợp với nhiệm vụ, công việc quản lý dự án thực hiện và các chế độ chính sách có liên quan. Chi phí quản lý dự án chỉ được điều chỉnh khi thay đổi về phạm vi công việc quản lý dự án, tiến độ thực hiện dự án, điều chỉnh dự án.</p>
+<p class="khoan">4. Trường hợp thuê tư vấn quản lý dự án thì chi phí tư vấn quản lý dự án được xác định bằng cách lập dự toán trên cơ sở nội dung, khối lượng công việc quản lý dự án được chủ đầu tư và tổ chức tư vấn thỏa thuận trong hợp đồng tư vấn quản lý dự án.</p>
+<p class="khoan">5. Trường hợp tổng thầu thực hiện hình thức hợp đồng EPC thực hiện một số công việc quản lý dự án thuộc trách nhiệm của chủ đầu tư thì tổng thầu được hưởng một phần chi phí quản lý dự án phù hợp với phạm vi, khối lượng công việc quản lý dự án do chủ đầu tư giao và được thỏa thuận trong hợp đồng tổng thầu.</p>
+<p class="khoan">6. Tổng chi phí quản lý dự án phần công việc do chủ đầu tư thực hiện và chi phí quản lý dự án do tư vấn quản lý dự án, tổng thầu thực hiện theo quy định tại khoản 4, 5 Điều này không vượt quá chi phí quản lý dự án đã được xác định, phê duyệt theo quy định.</p>
+<h3 id="d31"><a class="neo" href="#d31">#</a>Điều 31. Chi phí tư vấn đầu tư xây dựng</h3>
+<p class="khoan">1. Các công việc tư vấn đầu tư xây dựng gồm:</p>
+<p class="diem">a) Lập nhiệm vụ, lập phương án kỹ thuật khảo sát xây dựng, lập nhiệm vụ thiết kế; thực hiện khảo sát xây dựng, giám sát khảo sát xây dựng; lập Báo cáo nghiên cứu tiền khả thi đầu tư xây dựng (nếu có), Báo cáo đề xuất chủ trương đầu tư (nếu có), Báo cáo nghiên cứu khả thi đầu tư xây dựng hoặc Báo cáo kinh tế - kỹ thuật đầu tư xây dựng;</p>
+<p class="diem">b) Thẩm tra Báo cáo nghiên cứu tiền khả thi đầu tư xây dựng (nếu có), Báo cáo nghiên cứu khả thi đầu tư xây dựng hoặc Báo cáo kinh tế - kỹ thuật đầu tư xây dựng; thẩm tra thiết kế công nghệ của dự án (nếu có); thẩm tra phương án bồi thường, hỗ trợ, tái định cư; thi tuyển phương án kiến trúc; thiết kế xây dựng công trình; thẩm tra thiết kế xây dựng công trình, dự toán xây dựng;</p>
+<p class="diem">c) Lập, thẩm định hồ sơ mời quan tâm, hồ sơ mời sơ tuyển, hồ sơ mời thầu, hồ sơ yêu cầu và đánh giá hồ sơ quan tâm, hồ sơ dự sơ tuyển, hồ sơ dự thầu, hồ sơ đề xuất để lựa chọn nhà thầu trong hoạt động xây dựng; thẩm định kết quả lựa chọn nhà thầu trong hoạt động xây dựng; giám sát thi công xây dựng, giám sát lắp đặt thiết bị;</p>
+<p class="diem">d) Lập, thẩm tra định mức xây dựng, giá xây dựng công trình, chỉ số giá xây dựng công trình; thẩm tra an toàn giao thông; áp dụng mô hình thông tin công trình (BIM);</p>
+<p class="diem">đ) Tư vấn quản lý dự án (trong trường hợp thuê tư vấn); thí nghiệm chuyên ngành xây dựng; kiểm tra chất lượng vật liệu, cấu kiện, sản phẩm xây dựng, thiết bị lắp đặt vào công trình theo yêu cầu của chủ đầu tư (nếu có); kiểm định chất lượng bộ phận công trình, hạng mục công trình, toàn bộ công trình (nếu có); giám sát, đánh giá dự án đầu tư xây dựng công trình (trong trường hợp thuê tư vấn);</p>
+<p class="diem">e) Lập báo cáo đánh giá tác động môi trường sơ bộ, báo cáo đánh giá tác động môi trường, quan trắc và giám sát môi trường trong quá trình thi công xây dựng theo quy định của pháp luật về bảo vệ môi trường;</p>
+<p class="diem">g) Thực hiện việc quy đổi vốn đầu tư xây dựng công trình sau khi hoàn thành được nghiệm thu, bàn giao đưa vào sử dụng (nếu có);</p>
+<p class="diem">h) Các công việc tư vấn khác có liên quan.</p>
+<p class="khoan">2. Nội dung chi phí công việc tư vấn đầu tư xây dựng gồm chi phí nhân công tư vấn (tiền lương, các khoản phụ cấp lương, tiền thưởng, phúc lợi tập thể, các khoản đóng góp bảo hiểm xã hội, bảo hiểm y tế, bảo hiểm thất nghiệp, kinh phí công đoàn, trích nộp khác theo quy định của pháp luật đối với các cá nhân thực hiện công việc tư vấn tại dự án); chi phí ứng dụng khoa học công nghệ, quản lý hệ thống thông tin công trình; chi phí thanh toán các dịch vụ công cộng, vật tư văn phòng phẩm, thông tin, liên lạc; chi phí thuê mướn, sửa chữa, mua sắm tài sản phục vụ tư vấn cho dự án (nếu có); chi phí quản lý của tổ chức tư vấn; chi phí khác; thu nhập chịu thuế tính trước; thuế giá trị gia tăng và chi phí dự phòng. Riêng chi phí khảo sát xây dựng, thí nghiệm chuyên ngành xây dựng gồm các khoản mục chi phí quy định tại khoản 2 <a class="lk-dieu" href="#d12">Điều 12</a> Nghị định này và các chi phí khác có liên quan (nếu có).</p>
+<p class="khoan">3. Chi phí tư vấn đầu tư xây dựng được xác định bằng định mức tỷ lệ phần trăm (%) do Bộ Xây dựng ban hành hoặc bằng cách lập dự toán trên cơ sở phạm vi công việc tư vấn, khối lượng công việc phải thực hiện, kế hoạch thực hiện của gói thầu và các quy định về chế độ, chính sách do nhà nước ban hành.</p>
+<p class="khoan">4. Chi phí tư vấn đầu tư xây dựng đã phê duyệt là chi phí tối đa để thực hiện công tác tư vấn đầu tư xây dựng và chỉ được điều chỉnh khi thay đổi về phạm vi công việc, điều kiện và tiến độ thực hiện công tác tư vấn đầu tư xây dựng. Chi phí tư vấn đầu tư xây dựng được quản lý thông qua hợp đồng tư vấn xây dựng.</p>
+<p class="khoan">5. Trường hợp chủ đầu tư, các Ban quản lý dự án đầu tư xây dựng có đủ điều kiện năng lực theo quy định thực hiện một số công việc tư vấn đầu tư xây dựng thì được bổ sung chi phí thực hiện các công việc này vào chi phí quản lý dự án.</p>
+<p class="khoan">6. Chi phí thuê tư vấn nước ngoài thực hiện một số loại công việc tư vấn thực hiện theo quy định tại <a class="lk-dieu" href="#d32">Điều 32</a> Nghị định này.</p>
+<h3 id="d32"><a class="neo" href="#d32">#</a>Điều 32. Chi phí thuê tư vấn nước ngoài</h3>
+<p class="khoan">1. Người quyết định đầu tư quyết định việc thuê tư vấn nước ngoài theo quy định của pháp luật về đấu thầu.</p>
+<p class="khoan">2. Chi phí thuê tư vấn nước ngoài được xác định phù hợp với loại công việc tư vấn trên cơ sở số lượng chuyên gia, trình độ chuyên gia tư vấn, thời gian làm việc của chuyên gia, mức tiền lương của chuyên gia của quốc gia và khu vực dự kiến thuê và các chi phí cần thiết khác để hoàn thành công việc tư vấn.</p>
+<p class="khoan">3. Chi phí thuê tư vấn nước ngoài xác định theo dự toán hoặc cơ sở dữ liệu chi phí thuê tư vấn nước ngoài của các công trình, dự án tương tự tại Việt Nam. Dự toán chi phí thuê tư vấn nước ngoài là toàn bộ chi phí cần thiết dự kiến để hoàn thành dịch vụ tư vấn xây dựng được thuê, gồm: chi phí chuyên gia, chi phí quản lý, các khoản chi phí khác có liên quan, thu nhập chịu thuế tính trước, chi phí dự phòng và các khoản thuế phải nộp theo quy định của pháp luật.</p>
+<p class="khoan">4. Dự toán chi phí thuê tư vấn nước ngoài do cơ quan chuyên môn trực thuộc người quyết định đầu tư thẩm định trình người quyết định đầu tư phê duyệt. Trường hợp dự án do Thủ tướng Chính phủ quyết định đầu tư, giao cơ quan quản lý cấp trên của chủ đầu tư tổ chức thẩm định, phê duyệt.</p>
+<p class="khoan">5. Phương pháp xác định chi phí thuê tư vấn nước ngoài thực hiện theo quy định của Bộ trưởng Bộ Xây dựng.</p>
+<h2 id="chuong-vi"><a class="neo" href="#chuong-vi">#</a>Chương VI<br><span>THANH TOÁN, QUYẾT TOÁN HỢP ĐỒNG XÂY DỰNG</span></h2>
+<p>VÀ THANH TOÁN, QUYẾT TOÁN VỐN ĐẦU TƯ XÂY DỰNG</p>
+<h3 id="d33"><a class="neo" href="#d33">#</a>Điều 33. Thanh toán, quyết toán hợp đồng xây dựng</h3>
+<p>Việc thanh toán, quyết toán hợp đồng xây dựng thực hiện theo các quy định tại Nghị định quy định chi tiết về hợp đồng xây dựng.</p>
+<h3 id="d34"><a class="neo" href="#d34">#</a>Điều 34. Thanh toán vốn đầu tư xây dựng</h3>
+<p class="khoan">1. Việc thanh toán, thời hạn thanh toán vốn đầu tư xây dựng:</p>
+<p class="diem">a) Dự án sử dụng vốn đầu tư công thực hiện theo quy định của pháp luật về đầu tư công;</p>
+<p class="diem">b) Dự án sử dụng vốn nhà nước ngoài đầu tư công, dự án PPP thực hiện theo quy định của pháp luật có liên quan.</p>
+<p class="khoan">2. Chủ đầu tư hoặc đại diện hợp pháp của chủ đầu tư chịu trách nhiệm về giá trị đề nghị thanh toán trong hồ sơ đề nghị thanh toán theo quy định; cơ quan thanh toán vốn đầu tư không chịu trách nhiệm về tính chính xác của giá trị đề nghị thanh toán trong hồ sơ đề nghị thanh toán của chủ đầu tư hoặc đại diện hợp pháp của chủ đầu tư. Trong quá trình thanh toán, trường hợp phát hiện những sai sót trong hồ sơ đề nghị thanh toán, cơ quan thanh toán vốn đầu tư thông báo bằng văn bản để chủ đầu tư hoặc đại diện hợp pháp của chủ đầu tư bổ sung, hoàn chỉnh hồ sơ.</p>
+<p class="khoan">3. Nghiêm cấm cơ quan thanh toán vốn đầu tư và chủ đầu tư tự đặt ra các quy định trái pháp luật trong việc thanh toán vốn đầu tư xây dựng.</p>
+<h3 id="d35"><a class="neo" href="#d35">#</a>Điều 35. Quyết toán vốn đầu tư xây dựng</h3>
+<p class="khoan">1. Dự án đầu tư xây dựng phải thực hiện quyết toán vốn đầu tư xây dựng sau khi hoàn thành bàn giao đưa vào sử dụng hoặc dừng thực hiện vĩnh viễn khi cấp có thẩm quyền có văn bản dừng hoặc cho phép chấm dứt thực hiện dự án.</p>
+<p class="khoan">2. Vốn đầu tư được quyết toán phải nằm trong giới hạn tổng mức đầu tư xây dựng được phê duyệt hoặc được điều chỉnh theo quy định của pháp luật.</p>
+<p class="khoan">3. Vốn đầu tư được quyết toán là toàn bộ chi phí hợp pháp thực hiện trong quá trình đầu tư xây dựng để đưa công trình, của dự án vào khai thác, sử dụng. Chi phí hợp pháp là toàn bộ các khoản chi phí thực hiện trong phạm vi dự án, thiết kế, dự toán được phê duyệt; hợp đồng xây dựng đã ký kết theo quy định của pháp luật kể cả phần điều chỉnh, bổ sung được phê duyệt. Riêng dự án PPP thực hiện theo quy định của pháp luật về đầu tư theo hình thức đối tác công tư.</p>
+<p class="khoan">4. Nhà thầu có trách nhiệm lập hồ sơ quyết toán hợp đồng đã ký kết với chủ đầu tư theo quy định của pháp luật về hợp đồng xây dựng làm cơ sở quyết toán vốn đầu tư.</p>
+<p class="khoan">5. Chủ đầu tư có trách nhiệm thực hiện quyết toán vốn đầu tư xây dựng trong phạm vi tổng mức đầu tư của dự án được phê duyệt; lập Hồ sơ quyết toán vốn đầu tư xây dựng và quy đổi vốn đầu tư xây dựng để trình người quyết định đầu tư phê duyệt chậm nhất là 09 tháng kể từ ngày công trình được ký biên bản nghiệm thu hoàn thành, bàn giao đưa công trình vào khai thác, sử dụng. Đối với hạng mục công trình độc lập hoặc công trình thuộc dự án có nhiều công trình được hoàn thành, bàn giao đưa vào khai thác, sử dụng, trường hợp cần thiết phải quyết toán ngay thì chủ đầu tư báo cáo người quyết định đầu tư xem xét, quyết định.</p>
+<p class="khoan">6. Cơ quan thẩm tra, phê duyệt quyết toán có trách nhiệm thực hiện thẩm tra, phê duyệt quyết toán chậm nhất là 09 tháng kể từ ngày nhận đủ hồ sơ quyết toán theo quy định.</p>
+<p class="khoan">7. Chủ đầu tư có trách nhiệm giải quyết công nợ, tất toán tài khoản dự án tại cơ quan thanh toán vốn đầu tư trong vòng 06 tháng kể từ khi có quyết định phê duyệt quyết toán vốn đầu tư dự án hoàn thành. Trường hợp dự án hoàn thành đã được phê duyệt quyết toán chưa được bố trí đủ vốn, chủ đầu tư có trách nhiệm báo cáo Người quyết định đầu tư và các cơ quan liên quan bố trí vốn để giải quyết công nợ, tất toán tài khoản dự án theo quy định.</p>
+<p class="khoan">8. Đối với các dự án đầu tư xây dựng sử dụng vốn đầu tư công, sau khi kết thúc niên độ ngân sách, chủ đầu tư thực hiện việc quyết toán, sử dụng vốn đầu tư theo niên độ theo quy định của Bộ Tài chính.</p>
+<p class="khoan">9. Chủ đầu tư chậm thực hiện quyết toán theo quy định tại khoản 5 Điều này bị xử lý theo quy định của pháp luật về xử phạt vi phạm hành chính trong hoạt động đầu tư xây dựng.</p>
+<p class="khoan">10. Thẩm quyền phê duyệt quyết toán vốn đầu tư:</p>
+<p class="diem">a) Đối với các dự án quan trọng quốc gia và các dự án quan trọng khác do Thủ tướng Chính phủ quyết định đầu tư, giao cơ quan quản lý cấp trên của chủ đầu tư phê duyệt quyết toán các dự án thành phần sử dụng vốn đầu tư công và các dự án thành phần sử dụng vốn nhà nước ngoài đầu tư công;</p>
+<p class="diem">b) Đối với các dự án còn lại, người quyết định đầu tư là người có thẩm quyền phê duyệt quyết toán vốn đầu tư hoặc ủy quyền phê duyệt quyết toán vốn đầu tư dự án hoàn thành;</p>
+<p class="diem">c) Đối với dự án PPP thực hiện theo quy định của pháp luật về đầu tư theo hình thức đối tác công tư.</p>
+<h2 id="chuong-vii"><a class="neo" href="#chuong-vii">#</a>Chương VII<br><span>QUYỀN, NGHĨA VỤ VÀ TRÁCH NHIỆM CỦA NGƯỜI QUYẾT ĐỊNH</span></h2>
+<p>ĐẦU TƯ, CHỦ ĐẦU TƯ, NHÀ THẦU XÂY DỰNG TRONG QUẢN LÝ</p>
+<p>CHI PHÍ ĐẦU TƯ XÂY DỰNG</p>
+<h3 id="d36"><a class="neo" href="#d36">#</a>Điều 36. Quyền và trách nhiệm của người quyết định đầu tư</h3>
+<p class="khoan">1. Thực hiện quy định về quyền và trách nhiệm của người quyết định đầu tư tại Điều 72 Luật Xây dựng và khoản 22 Điều 1 Luật sửa đổi, bổ sung một số điều của Luật Xây dựng và thẩm quyền quy định tại Nghị định này và pháp luật khác có liên quan.</p>
+<p class="khoan">2. Quyết định giá gói thầu trong kế hoạch lựa chọn nhà thầu, loại hợp đồng, hình thức hợp đồng.</p>
+<h3 id="d37"><a class="neo" href="#d37">#</a>Điều 37. Quyền và nghĩa vụ của chủ đầu tư</h3>
+<p class="khoan">1. Thực hiện quy định về quyền và nghĩa vụ của chủ đầu tư tại Điều 68 Luật Xây dựng và thẩm quyền quy định tại Nghị định này và pháp luật khác có liên quan.</p>
+<p class="khoan">2. Chấp thuận các đề xuất về thay đổi vật tư, vật liệu xây dựng, biện pháp thi công, yêu cầu kỹ thuật theo đề xuất của tư vấn thiết kế hoặc nhà thầu thi công xây dựng nhưng phải đảm bảo các yêu cầu về mặt kỹ thuật, mỹ thuật, chất lượng, tiến độ, an toàn, bảo vệ môi trường theo các thỏa thuận của hợp đồng xây dựng đã ký kết phù hợp với quy định của pháp luật về hợp đồng xây dựng và mục tiêu của dự án.</p>
+<p class="khoan">3. Quản lý chặt chẽ, sử dụng nguồn vốn bố trí cho dự án đúng mục đích; kiểm soát chi phí đầu tư xây dựng không vượt tổng mức đầu tư xây dựng theo quy định, đảm bảo tiến độ, hiệu quả của dự án.</p>
+<p class="khoan">4. Thực hiện một số công việc tư vấn đầu tư xây dựng nếu có đủ điều kiện năng lực theo quy định.</p>
+<p class="khoan">5. Cung cấp thông tin dữ liệu của dự án theo yêu cầu của cơ quan quản lý nhà nước; phối hợp hoặc tổ chức thu thập thông tin quản lý chi phí theo yêu cầu của cơ quan quản lý nhà nước.</p>
+<p class="khoan">6. Tạm ứng, thanh toán và quyết toán hợp đồng theo các quy định trong hợp đồng đã ký kết với nhà thầu.</p>
+<p class="khoan">7. Mua bảo hiểm công trình đối với các công trình có quy định phải mua bảo hiểm hoặc ủy quyền cho nhà thầu mua bảo hiểm thông qua hợp đồng xây dựng.</p>
+<p class="khoan">8. Thực hiện nộp phạt khi bị xử phạt vi phạm hành chính trong hoạt động đầu tư xây dựng từ nguồn chi phí quản lý dự án.</p>
+<h3 id="d38"><a class="neo" href="#d38">#</a>Điều 38. Quyền và nghĩa vụ của nhà thầu tư vấn thực hiện công việc về quản lý chi phí đầu tư xây dựng</h3>
+<p class="khoan">1. Nhà thầu tư vấn có các quyền và nghĩa vụ được quy định trong hợp đồng tư vấn thực hiện công việc về quản lý chi phí đầu tư xây dựng quy định tại Nghị định quy định chi tiết một số nội dung về quản lý dự án đầu tư xây dựng và các pháp luật khác có liên quan.</p>
+<p class="khoan">2. Yêu cầu chủ đầu tư cung cấp thông tin, tài liệu liên quan đến nhiệm vụ tư vấn được giao.</p>
+<p class="khoan">3. Chịu trách nhiệm về nội dung, chất lượng, tiến độ công việc tư vấn do mình thực hiện; cung cấp thông tin dữ liệu quản lý chi phí của dự án khi cơ quan quản lý nhà nước và chủ đầu tư yêu cầu.</p>
+<p class="khoan">4. Được bảo hộ quyền sở hữu trí tuệ đối với sản phẩm tư vấn của mình theo quy định của pháp luật.</p>
+<p class="khoan">5. Từ chối thực hiện yêu cầu trái pháp luật của chủ đầu tư.</p>
+<p class="khoan">6. Bồi thường thiệt hại do không tuân thủ các quy định của pháp luật về quản lý chi phí đầu tư xây dựng và vi phạm hợp đồng làm thiệt hại cho chủ đầu tư.</p>
+<h3 id="d39"><a class="neo" href="#d39">#</a>Điều 39. Quyền và nghĩa vụ của nhà thầu thi công xây dựng</h3>
+<p class="khoan">1. Nhà thầu thi công xây dựng có các quyền và nghĩa vụ được quy định trong hợp đồng thi công xây dựng và các pháp luật khác có liên quan.</p>
+<p class="khoan">2. Quyết định định mức dự toán, giá xây dựng công trình và các chi phí khác có liên quan khi xác định giá dự thầu để tham gia đấu thầu.</p>
+<p class="khoan">3. Được đề xuất, thỏa thuận với chủ đầu tư về định mức xây dựng, giá xây dựng công trình đối với các công việc phát sinh theo quy định trong hợp đồng xây dựng, phù hợp với các quy định của pháp luật về quản lý chi phí đầu tư xây dựng và hợp đồng xây dựng.</p>
+<p class="khoan">4. Phối hợp với chủ đầu tư trong việc tổ chức khảo sát để xác định các định mức điều chỉnh, định mức mới trong quá trình thi công xây dựng (nếu có) theo quy định tại điểm a khoản 5 <a class="lk-dieu" href="#d21">Điều 21</a> Nghị định này.</p>
+<p class="khoan">5. Cung cấp thông tin dữ liệu của dự án theo yêu cầu của cơ quan quản lý nhà nước; phối hợp hoặc tổ chức thu thập thông tin, dữ liệu liên quan đến chi phí đầu tư xây dựng theo yêu cầu của cơ quan quản lý nhà nước.</p>
+<p class="khoan">6. Bồi thường thiệt hại do không tuân thủ các quy định của pháp luật về quản lý chi phí đầu tư xây dựng và vi phạm hợp đồng làm thiệt hại cho chủ đầu tư.</p>
+<h2 id="chuong-viii"><a class="neo" href="#chuong-viii">#</a>Chương VIII<br><span>QUẢN LÝ NHÀ NƯỚC VỀ CHI PHÍ ĐẦU TƯ XÂY DỰNG</span></h2>
+<h3 id="d40"><a class="neo" href="#d40">#</a>Điều 40. Bộ Xây dựng</h3>
+<p class="khoan">1. Chịu trách nhiệm thống nhất quản lý nhà nước về chi phí đầu tư xây dựng.</p>
+<p class="khoan">2. Hướng dẫn về nội dung, phương pháp xác định và quản lý, kiểm soát chi phí đầu tư xây dựng công trình, gồm: sơ bộ tổng mức đầu tư xây dựng, tổng mức đầu tư xây dựng, dự toán xây dựng, định mức xây dựng và giá xây dựng công trình, suất vốn đầu tư xây dựng, chỉ số giá xây dựng, đơn giá nhân công xây dựng, giá ca máy và thiết bị thi công, đo bóc khối lượng công trình, quy đổi vốn đầu tư xây dựng, chi phí tư vấn đầu tư xây dựng.</p>
+<p class="khoan">3. Ban hành định mức xây dựng; công bố suất vốn đầu tư xây dựng, giá xây dựng tổng hợp, chỉ số giá xây dựng quốc gia, định mức các hao phí và các dữ liệu cơ bản để tính giá ca máy. Tổ chức rà soát thường xuyên và tổng hợp kết quả rà soát điều chỉnh, bổ sung các định mức và ban hành theo quy định.</p>
+<p class="khoan">4. Chủ trì tổ chức xây dựng, hướng dẫn và vận hành hệ thống cơ sở dữ liệu về định mức xây dựng, giá xây dựng công trình và chỉ số giá xây dựng.</p>
+<p class="khoan">5. Thanh tra, kiểm tra việc thực hiện các quy định về quản lý chi phí đầu tư xây dựng.</p>
+<h3 id="d41"><a class="neo" href="#d41">#</a>Điều 41. Bộ Kế hoạch và Đầu tư</h3>
+<p class="khoan">1. Chủ trì, phối hợp với các đơn vị liên quan thẩm định nguồn vốn và khả năng bố trí vốn cho các dự án đầu tư xây dựng sử dụng vốn đầu tư công; tổng hợp trình Chính phủ, Thủ tướng Chính phủ kế hoạch đầu tư công trung hạn và hàng năm của quốc gia.</p>
+<p class="khoan">2. Tổ chức thực hiện giám sát, đánh giá đầu tư, kiểm tra, thanh tra đối với các dự án sử dụng vốn đầu tư công theo quy định của pháp luật.</p>
+<h3 id="d42"><a class="neo" href="#d42">#</a>Điều 42. Bộ Tài chính</h3>
+<p class="khoan">1. Quy định về quản lý, sử dụng các khoản thu từ hoạt động tư vấn, quản lý dự án của các chủ đầu tư, ban quản lý dự án sử dụng vốn đầu tư công.</p>
+<p class="khoan">2. Thanh tra, kiểm tra việc thanh toán, quyết toán vốn đầu tư xây dựng công trình, dự án hoàn thành.</p>
+<h3 id="d43"><a class="neo" href="#d43">#</a>Điều 43. Các bộ quản lý công trình xây dựng chuyên ngành và Ủy ban nhân dân cấp tỉnh</h3>
+<p class="khoan">1. Các bộ quản lý công trình xây dựng chuyên ngành</p>
+<p class="diem">a) Căn cứ phương pháp lập định mức xây dựng do Bộ Xây dựng hướng dẫn, tổ chức xây dựng và ban hành các định mức xây dựng cho các công tác xây dựng đặc thù của chuyên ngành;</p>
+<p class="diem">b) Định kỳ rà soát hệ thống định mức xây dựng do mình ban hành và gửi những định mức xây dựng mới, định mức điều chỉnh về Bộ Xây dựng để theo dõi, quản lý theo quy định.</p>
+<p class="khoan">2. Bộ Quốc phòng quy định về phương pháp xác định dự toán chi phí rà phá bom mìn, vật nổ sau khi lấy ý kiến thống nhất của Bộ Xây dựng.</p>
+<p class="khoan">3. Ủy ban nhân dân cấp tỉnh</p>
+<p class="diem">a) Hướng dẫn lập và quản lý chi phí đầu tư xây dựng; kiểm tra việc thực hiện các quy định về quản lý chi phí đầu tư xây dựng trên địa bàn;</p>
+<p class="diem">b) Căn cứ phương pháp lập định mức xây dựng do Bộ Xây dựng hướng dẫn, tổ chức xây dựng và ban hành định mức cho các công tác xây dựng đặc thù của địa phương;</p>
+<p class="diem">c) Định kỳ rà soát hệ thống định mức xây dựng do mình ban hành và gửi những định mức xây dựng mới, định mức điều chỉnh về Bộ Xây dựng để theo dõi, quản lý theo quy định;</p>
+<p class="diem">d) Công bố đơn giá xây dựng công trình của địa phương; công bố hoặc phân cấp, ủy quyền cho Sở Xây dựng công bố chỉ số giá xây dựng; phân cấp, ủy quyền cho Sở Xây dựng công bố giá vật liệu xây dựng, thiết bị công trình, đơn giá nhân công xây dựng, giá ca máy và thiết bị thi công, giá thuê máy và thiết bị thi công;</p>
+<p class="diem">đ) Bố trí ngân sách hàng năm cho việc xây dựng, ban hành, công bố các thông tin, dữ liệu được quy định tại điểm b khoản này.</p>
+<h2 id="chuong-ix"><a class="neo" href="#chuong-ix">#</a>Chương IX<br><span>ĐIỀU KHOẢN THI HÀNH</span></h2>
+<h3 id="d44"><a class="neo" href="#d44">#</a>Điều 44. Quy định chuyển tiếp</h3>
+<p class="khoan">1. Đối với các dự án đầu tư xây dựng đã trình thẩm định trước ngày 01 tháng 01 năm 2021 theo quy định của Luật Xây dựng năm 2014 nhưng chưa có thông báo kết quả thẩm định tổng mức đầu tư xây dựng trước ngày Nghị định này có hiệu lực thi hành, việc thẩm định được tiếp tục thực hiện theo quy định của Luật Xây dựng năm 2014 và các văn bản quy phạm pháp luật hướng dẫn thi hành; các hoạt động quản lý chi phí đầu tư xây dựng tiếp theo thực hiện theo quy định của Nghị định này.</p>
+<p class="khoan">2. Đối với các dự án đầu tư xây dựng đã có thông báo kết quả thẩm định tổng mức đầu tư xây dựng nhưng chưa phê duyệt trước ngày Nghị định này có hiệu lực thi hành không phải thẩm định lại; các hoạt động quản lý chi phí đầu tư xây dựng tiếp theo thực hiện theo quy định của Nghị định này</p>
+<p class="khoan">3. Đối với các dự án đầu tư xây dựng đã phê duyệt trước ngày Nghị định này có hiệu lực thi hành chưa thực hiện công việc nào thuộc giai đoạn thực hiện dự án (đối với trường hợp cần lựa chọn nhà thầu là chưa phát hành hồ sơ mời thầu, hồ sơ yêu cầu), các hoạt động quản lý chi phí đầu tư xây dựng tiếp theo thực hiện theo quy định của Nghị định này.</p>
+<p class="khoan">4. Đối với các dự án đầu tư xây dựng đã phê duyệt trước ngày Nghị định này có hiệu lực thi hành đã hoặc đang thực hiện một hoặc một số các công việc thuộc giai đoạn thực hiện dự án, việc chuyển tiếp về quản lý chi phí đầu tư xây dựng đối với các công việc chưa thực hiện như sau:</p>
+<p class="diem">a) Nội dung thẩm định, thẩm quyền thẩm định, phê duyệt chi phí đầu tư xây dựng thực hiện theo quy định của Nghị định này và Nghị định quy định chi tiết một số nội dung về quản lý dự án đầu tư xây dựng;</p>
+<p class="diem">b) Việc xác định và quản lý chi phí đầu tư xây dựng (ngoài các nội dung nêu tại điểm a khoản này) tiếp tục thực hiện theo quy định của pháp luật về quản lý chi phí đầu tư xây dựng đang áp dụng cho dự án;</p>
+<p class="diem">c) Việc chuyển tiếp áp dụng, tham khảo định mức xây dựng thực hiện theo quy định tại khoản 5 Điều này.</p>
+<p class="khoan">5. Hệ thống định mức xây dựng đã được cơ quan có thẩm quyền ban hành, công bố tiếp tục được áp dụng, tham khảo để xác định chi phí đầu tư xây dựng theo các quy định của pháp luật về quản lý chi phí đầu tư xây dựng áp dụng cho dự án cho đến khi hệ thống định mức quy định tại điểm a, b khoản 1 <a class="lk-dieu" href="#d22">Điều 22</a> Nghị định này được các cơ quan có thẩm quyền ban hành và có hiệu lực.</p>
+<p class="khoan">6. Hệ thống giá xây dựng công trình và chỉ số giá xây dựng do cơ quan có thẩm quyền công bố trước ngày Nghị định này có hiệu lực thi hành được tiếp tục tham khảo, sử dụng để xác định chi phí đầu tư xây dựng cho đến khi hệ thống giá xây dựng công trình và chỉ số giá xây dựng được công bố theo quy định tại Điều 26, <a class="lk-dieu" href="#d27">Điều 27</a> của Nghị định này. Ủy ban nhân dân cấp tỉnh tổ chức cập nhật, hướng dẫn sử dụng đơn giá xây dựng công trình khi hệ thống định mức quy định tại điểm a, b khoản 1 <a class="lk-dieu" href="#d22">Điều 22</a> Nghị định này được các cơ quan có thẩm quyền ban hành.</p>
+<p class="khoan">7. Các phương pháp xác định chi phí đầu tư xây dựng được ban hành trước thời điểm Nghị định này có hiệu lực thi hành được tiếp tục sử dụng để xác định chi phí đầu tư xây dựng đối với các dự án đang thực hiện các công việc chuẩn bị dự án và các dự án quy định tại khoản 1, 2, 3 Điều này cho đến khi các phương pháp nêu tại khoản 2 <a class="lk-dieu" href="#d40">Điều 40</a> Nghị định này có hiệu lực thi hành.</p>
+<p class="khoan">8. Việc cập nhật chi phí đầu tư xây dựng theo hệ thống định mức xây dựng, giá xây dựng, các phương pháp xác định chi phí đầu tư xây dựng sau khi cơ quan có thẩm quyền ban hành, công bố và có hiệu lực theo quy định tại Nghị định này được thực hiện như sau:</p>
+<p class="diem">a) Tổng mức đầu tư xây dựng đã thẩm định hoặc phê duyệt thì không phải thẩm định hoặc phê duyệt lại. Chủ đầu tư tổ chức xác định dự toán xây dựng theo hệ thống định mức xây dựng, giá xây dựng, các phương pháp xác định chi phí đầu tư xây dựng được ban hành, công bố theo quy định;</p>
+<p class="diem">b) Dự toán xây dựng đã thẩm định hoặc phê duyệt thì không phải thẩm định hoặc phê duyệt lại;</p>
+<p class="diem">c) Các gói thầu chưa phát hành hồ sơ mời thầu, hồ sơ yêu cầu trước ngày hệ thống định mức xây dựng, giá xây dựng, các phương pháp xác định chi phí đầu tư xây dựng được ban hành, công bố và có hiệu lực: chủ đầu tư tự thực hiện việc cập nhật dự toán gói thầu để xác định lại giá gói thầu trong kế hoạch lựa chọn nhà thầu đã được phê duyệt, làm cơ sở lựa chọn nhà thầu theo quy định của pháp luật về đấu thầu;</p>
+<p class="diem">d) Các gói thầu đã phát hành hồ sơ mời thầu, hồ sơ yêu cầu nhưng chưa đóng thầu thì chủ đầu tư xem xét, quyết định việc cập nhật dự toán gói thầu để xác định lại giá gói thầu làm cơ sở lựa chọn nhà thầu theo quy định của pháp luật về đấu thầu. Trường hợp đã đóng thầu, thực hiện theo nội dung hồ sơ mời thầu, hồ sơ yêu cầu, hồ sơ dự thầu, hồ sơ đề xuất; không phải cập nhật lại giá gói thầu;</p>
+<p class="diem">đ) Trường hợp cần thiết, người quyết định đầu tư, chủ đầu tư quyết định việc cập nhật, thẩm định, phê duyệt lại tổng mức đầu tư xây dựng tại điểm a khoản này; dự toán xây dựng tại điểm b khoản này theo thẩm quyền;</p>
+<p class="diem">e) Trường hợp cập nhật, xác định lại tổng mức đầu tư xây dựng, dự toán xây dựng, giá gói thầu xây dựng quy định tại điểm c, d, đ khoản này làm vượt tổng mức đầu tư xây dựng, dự toán xây dựng đã phê duyệt, thì việc thẩm định, phê duyệt tổng mức đầu tư xây dựng điều chỉnh, dự toán xây dựng điều chỉnh thực hiện theo quy định.</p>
+<h3 id="d45"><a class="neo" href="#d45">#</a>Điều 45. Tổ chức thực hiện</h3>
+<p class="khoan">1. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương, Thủ trưởng các tổ chức chính trị, chính trị - xã hội, tổ chức chính trị - xã hội nghề nghiệp và các tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này.</p>
+<p class="khoan">2. Bộ Xây dựng chủ trì, phối hợp với các bộ, ngành liên quan chịu trách nhiệm hướng dẫn thực hiện Nghị định này.</p>
+<h3 id="d46"><a class="neo" href="#d46">#</a>Điều 46. Hiệu lực thi hành</h3>
+<p>Nghị định này có hiệu lực thi hành kể từ ngày ký và thay thế Nghị định số 68/2019/NĐ-CP ngày 14 tháng 8 năm 2019 của Chính phủ về quản lý chi phí đầu tư xây dựng./.</p>
+<p>TM. CHÍNH PHỦ</p>
+<p>THỦ TƯỚNG</p>
+<p>Nguyễn Xuân Phúc</p></article>
+</main></div>
+<button class="len" onclick="scrollTo(0,0)" title="Lên đầu trang">↑</button>
+<script src="../trang.js"></script>
+</body></html>

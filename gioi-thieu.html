@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="vi"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Giới thiệu – Kho luật Xây dựng</title>
+<link rel="stylesheet" href="kieu.css">
+<script>try{if(localStorage.getItem('toi')==='1')document.documentElement.classList.add('toi')}catch(e){}</script>
+</head><body>
+<header class="dau"><a class="logo" href="index.html">⚖ Kho luật Xây dựng</a>
+<nav><a href="index.html">Danh mục</a><a href="tim-kiem.html">Tìm kiếm</a><a href="gioi-thieu.html">Giới thiệu</a></nav>
+<form class="tim" action="tim-kiem.html"><input name="q" type="search" placeholder="Tìm số hiệu, tên, điều..." aria-label="Tìm kiếm"></form>
+<button class="nut-toi" onclick="document.documentElement.classList.toggle('toi');try{localStorage.setItem('toi',document.documentElement.classList.contains('toi')?'1':'0')}catch(e){}" title="Đổi nền sáng/tối">◐</button>
+</header>
+<main class="trang-chu"><h1>Giới thiệu</h1>
+<p>Trang tra cứu được dựng tự động từ kho văn bản cá nhân (chỉ mục <code>00_CHI_MUC_VAN_BAN_v13.csv</code>, ngày dựng 18/12/2026).</p>
+<ul>
+<li>Mỗi văn bản có một trang riêng, chia theo Phần/Chương/Mục/Điều, có mục lục bên trái và đường dẫn tới từng Điều (ví dụ <code>vb/LU001.html#d88</code>).</li>
+<li>Số hiệu văn bản khác có trong kho được tự gắn liên kết; mục "Văn bản liên quan trong kho" lấy từ các cột quan hệ của chỉ mục.</li>
+<li>Thông tin hiệu lực, sửa đổi, chuyển tiếp, ghi chú lấy nguyên từ chỉ mục kho. Đây là kết quả rà soát tại ngày ghi trong từng văn bản, không phải bảo đảm pháp lý.</li>
+<li>Nguyên văn là bản chuyển từ file gốc (bỏ số trang, nối dòng). Bảng biểu có thể lệch cột; khi trích dẫn chính thức hãy đối chiếu bản gốc tại nguồn ghi ở mỗi văn bản.</li>
+<li>Văn bản chỉ có bản scan chưa có nguyên văn dạng chữ: trang chỉ hiện thông tin và đường dẫn nguồn.</li>
+</ul></main>
+</body></html>

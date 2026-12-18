@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="vi"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kho luật Xây dựng – tra cứu</title>
+<link rel="stylesheet" href="kieu.css">
+<script>try{if(localStorage.getItem('toi')==='1')document.documentElement.classList.add('toi')}catch(e){}</script>
+</head><body>
+<header class="dau"><a class="logo" href="index.html">⚖ Kho luật Xây dựng</a>
+<nav><a href="index.html">Danh mục</a><a href="tim-kiem.html">Tìm kiếm</a><a href="gioi-thieu.html">Giới thiệu</a></nav>
+<form class="tim" action="tim-kiem.html"><input name="q" type="search" placeholder="Tìm số hiệu, tên, điều..." aria-label="Tìm kiếm"></form>
+<button class="nut-toi" onclick="document.documentElement.classList.toggle('toi');try{localStorage.setItem('toi',document.documentElement.classList.contains('toi')?'1':'0')}catch(e){}" title="Đổi nền sáng/tối">◐</button>
+</header>
+<main class="trang-chu">
+<h1>Kho luật Xây dựng – tra cứu theo điều</h1>
+<p class="phu">154 văn bản · chỉ mục 00_CHI_MUC_VAN_BAN_v13.csv · dựng ngày 18/12/2026. Trạng thái hiệu lực là kết quả rà soát của kho tại ngày ghi trong từng văn bản, không tự cập nhật theo thời gian.</p>
+<div class="bo-loc">
+<input id="q" type="search" placeholder="Lọc theo số hiệu, tên văn bản..." autofocus>
+<select id="loai"><option value="">Mọi loại</option></select>
+<select id="nhom"><option value="">Mọi nhóm</option></select>
+<select id="tt"><option value="">Mọi trạng thái</option></select>
+</div>
+<p id="dem" class="nho"></p>
+<table class="ds"><thead><tr><th>Số/ký hiệu</th><th>Tên văn bản</th><th>Loại</th><th>Ban hành</th><th>Hiệu lực</th><th>Trạng thái</th></tr></thead><tbody id="ds"></tbody></table>
+</main>
+<script src="trang.js"></script><script>danhMuc()</script>
+</body></html>

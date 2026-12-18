@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="vi"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tìm kiếm – Kho luật Xây dựng</title>
+<link rel="stylesheet" href="kieu.css">
+<script>try{if(localStorage.getItem('toi')==='1')document.documentElement.classList.add('toi')}catch(e){}</script>
+</head><body>
+<header class="dau"><a class="logo" href="index.html">⚖ Kho luật Xây dựng</a>
+<nav><a href="index.html">Danh mục</a><a href="tim-kiem.html">Tìm kiếm</a><a href="gioi-thieu.html">Giới thiệu</a></nav>
+<form class="tim" action="tim-kiem.html"><input name="q" type="search" placeholder="Tìm số hiệu, tên, điều..." aria-label="Tìm kiếm"></form>
+<button class="nut-toi" onclick="document.documentElement.classList.toggle('toi');try{localStorage.setItem('toi',document.documentElement.classList.contains('toi')?'1':'0')}catch(e){}" title="Đổi nền sáng/tối">◐</button>
+</header>
+<main class="trang-chu"><h1>Tìm kiếm</h1>
+<div class="bo-loc"><input id="q2" type="search" placeholder="Nhập từ khóa, ví dụ: bảo hành công trình, tạm ứng hợp đồng, Điều 88"><label><input type="checkbox" id="nd" checked> Tìm cả trong nội dung điều</label></div>
+<p id="dem2" class="nho">Gõ ít nhất 2 ký tự.</p><div id="kq"></div></main>
+<script src="trang.js"></script><script>timKiem()</script>
+</body></html>
